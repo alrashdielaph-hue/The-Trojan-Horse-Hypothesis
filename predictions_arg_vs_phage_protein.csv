@@ -1,0 +1,1333 @@
+id,prob_ARG,pred_label,true_label
+gb|AGW16411.1|ARO:3001517|OXA-329 [Acinetobacter calcoaceticus] ,1,ARG,ARG
+gb|AFA51699.1|ARO:3001980|CTX-M-121 [Escherichia coli] ,1,ARG,ARG
+gb|AIT76106.1|ARO:3002146|DHA-15 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|ACB05808.1|ARO:3003109|msrE [Acinetobacter baumannii] ,0.97825,ARG,ARG
+gb|AGH19769.1|ARO:3003198|rmtH [Klebsiella pneumoniae] ,0.98,ARG,ARG
+gb|AGE11905.1|ARO:3000904|TEM-34 [Haemophilus parainfluenzae] ,1,ARG,ARG
+gb|AGW16412.1|ARO:3001518|OXA-330 [Acinetobacter calcoaceticus] ,1,ARG,ARG
+gb|CAA90432.1|ARO:3003026|fusH [Streptomyces lividans] ,0.961666666666667,ARG,ARG
+gb|CAJ47134.2|ARO:3001133|SHV-79 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|BAM62793.1|ARO:3002233|IMP-42 [Acinetobacter soli] ,1,ARG,ARG
+gb|ADP02979.1|ARO:3002059|CMY-48 [Citrobacter freundii] ,1,ARG,ARG
+gb|AAC09012.1|ARO:3002243|CARB-4 [Pseudomonas aeruginosa] ,0.985,ARG,ARG
+gb|CAA90683.1|ARO:3003012|dfrA13 [Escherichia coli] ,0.976666666666667,ARG,ARG
+gb|ABA06586.1|ARO:3001119|SHV-64 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|BAH45481.1|ARO:3002815|clbB [Brevibacillus brevis NBRC 100599] ,0.97,ARG,ARG
+gb|AFO53532.1|ARO:3002883|rgt1438 [Streptomyces sp. WAC 01438] ,0.99875,ARG,ARG
+gb|CAD12765.1|ARO:3002203|IMP-12 [Pseudomonas putida] ,1,ARG,ARG
+gb|ACJ47200.1|ARO:3002612|aadA12 [Escherichia coli] ,1,ARG,ARG
+gb|AFH36332.1|ARO:3001677|OXA-236 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AHL30276.1|ARO:3001562|OXA-376 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AEP40500.1|ARO:3002912|vanN [Enterococcus faecium] ,0.97,ARG,ARG
+gb|AFP99885.1|ARO:3002299|VIM-29 [Escherichia coli] ,1,ARG,ARG
+gb|AAA71915.1|ARO:3000173|tet(E) [Escherichia coli] ,1,ARG,ARG
+gb|AAA99931.1|ARO:3003060|tsnR [Streptomyces laurentii] ,0.93,ARG,ARG
+gb|BAQ56016.1|ARO:3003659|IMP-51 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|ADC91899.1|ARO:3002343|GES-14 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|ABD30512.1|ARO:3000839|arlS [Staphylococcus aureus subsp. aureus NCTC 8325] ,0.965714285714286,ARG,ARG
+gb|ABA60809.1|ARO:3001141|SHV-89 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AAK55534.1|ARO:3001881|CTX-M-19 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AFC95894.1|ARO:3001814|OXA-199 [Shewanella xiamenensis] ,1,ARG,ARG
+gb|CAI30650.2|ARO:3001116|SHV-61 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|ABM97538.1|ARO:3001919|CTX-M-58 [Escherichia coli] ,1,ARG,ARG
+gb|AAW47922.1|ARO:3001002|TEM-138 [Salmonella enterica] ,1,ARG,ARG
+gb|AGK82336.1|ARO:3001383|TEM-206 [Escherichia coli] ,1,ARG,ARG
+gb|AXA30439.1|ARO:3002459|LEN-9 [Klebsiella variicola] ,1,ARG,ARG
+gb|ABW70410.1|ARO:3001644|OXA-113 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AIY30331.1|ARO:3003160|OXA-422 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AEP16366.1|ARO:3001784|OXA-181 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|CCK86744.1|ARO:3001347|SHV-164 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AAM77075.1|ARO:3002695|cmlA5 [uncultured bacterium] ,1,ARG,ARG
+gb|ABQ00181.1|ARO:3001024|TEM-158 [Escherichia coli] ,1,ARG,ARG
+gb|AAA76822.1|ARO:3002654|APH(3')-VIIa [Campylobacter jejuni] ,0.93125,ARG,ARG
+gb|AJG06172.1|ARO:3003172|ACT-37 [Enterobacter cloacae] ,1,ARG,ARG
+gb|AAS13759.1|ARO:3002278|VIM-8 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|ADI58618.1|ARO:3001658|OXA-174 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AAF93177.1|ARO:3001874|CTX-M-11 [Klebsiella pneumoniae] Partial,1,ARG,ARG
+gb|BAO05497.1|ARO:3002071|CMY-110 [Escherichia coli] ,1,ARG,ARG
+gb|AFO69261.1|ARO:3001984|CTX-M-125 [Enterobacter cloacae] ,1,ARG,ARG
+gb|AFQ23968.1|ARO:3001201|SHV-162 [Klebsiella pneumoniae] Partial,1,ARG,ARG
+gb|CAA74912.2|ARO:3000888|TEM-17 [Capnocytophaga ochracea] ,1,ARG,ARG
+gb|AJO16040.1|ARO:3001350|SHV-180 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|ACT33323.1|ARO:3002293|VIM-23 [Enterobacter cloacae] ,1,ARG,ARG
+gb|AGH70380.1|ARO:3002111|CMY-98 [Citrobacter freundii] ,1,ARG,ARG
+gb|AAS79458.1|ARO:3001302|chrB [Streptomyces bikiniensis] ,0.925555555555556,ARG,ARG
+gb|AIT76091.1|ARO:3002129|CMY-118 [Citrobacter freundii] ,1,ARG,ARG
+gb|ADB90239.1|ARO:3001041|TEM-176 [Escherichia coli] ,1,ARG,ARG
+gb|BAA34299.1|ARO:3003034|mexX [Pseudomonas aeruginosa PAO1] ,0.99,ARG,ARG
+gb|AAA99504.1|ARO:3002987|bcrA [Bacillus licheniformis] ,0.99,ARG,ARG
+gb|ABX54687.1|ARO:3002910|vanL [Enterococcus faecalis] ,0.980833333333333,ARG,ARG
+gb|AAS89982.1|ARO:3000975|TEM-112 [Escherichia coli] ,1,ARG,ARG
+gb|AAF03531.1|ARO:3002569|AAC(6')-Iy [Salmonella enterica subsp. enterica serovar Enteritidis] ,0.906150793650794,ARG,ARG
+gb|AFI72872.1|ARO:3002252|CARB-14 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AJO16044.1|ARO:3001391|TEM-214 [Escherichia coli] ,1,ARG,ARG
+gb|AAC14693.1|ARO:3002637|APH(2'')-IVa [Enterococcus casseliflavus] ,0.956071428571429,ARG,ARG
+gb|CEP30258.1|ARO:3002458|LEN-8 [Klebsiella variicola] ,1,ARG,ARG
+gb|AEG74319.1|ARO:3002794|QnrS5 [Aeromonas sobria] ,0.99,ARG,ARG
+gb|ACQ82807.1|ARO:3002497|PDC-1 [Pseudomonas aeruginosa PAO1] ,1,ARG,ARG
+gb|AHV80711.1|ARO:3002863|dfrA8 [Salmonella enterica subsp. enterica serovar Typhimurium] ,0.834833333333333,ARG,ARG
+gb|ABS30107.1|ARO:3002725|QnrB11 [Citrobacter freundii] ,1,ARG,ARG
+gb|ABP87778.1|ARO:3002720|QnrB6 [Pantoea agglomerans] ,1,ARG,ARG
+gb|AAU89706.1|ARO:3002464|LEN-16 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AAN84550.1|ARO:3002276|VIM-6 [Pseudomonas putida] ,1,ARG,ARG
+gb|AAR89917.1|ARO:3001812|OXA-54 [Shewanella oneidensis] ,0.99,ARG,ARG
+gb|ABU55430.1|ARO:3002591|AAC_6_IB_Su [Enterobacter cloacae] ,1,ARG,ARG
+gb|AAM92461.1|ARO:3002680|catB8 [Salmonella enterica subsp. enterica serovar Typhi] ,1,ARG,ARG
+gb|ABA06589.1|ARO:3001122|SHV-67 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AAA24786.1|ARO:3000368|vanC [Enterococcus gallinarum] ,0.984,ARG,ARG
+gb|AAB19430.2|ARO:3002242|CARB-3 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|CCP44758.1|ARO:3000392|Erm(37) [Mycobacterium tuberculosis H37Rv] ,0.951055555555556,ARG,ARG
+gb|AET05998.1|ARO:3001399|OXA-4 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|AAY43207.1|ARO:3002338|GES-9 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|AAD12162.1|ARO:3001299|Sfra_tlrB_TYL [Streptomyces fradiae] ,0.995,ARG,ARG
+gb|AFQ23962.1|ARO:3001195|SHV-156 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AEL17198.1|ARO:3001048|TEM-188 [Salmonella enterica] ,1,ARG,ARG
+gb|AFV48348.1|ARO:3002324|KPC-14 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|ABQ51091.1|ARO:3002039|CMY-28 [Escherichia coli] ,1,ARG,ARG
+gb|CAP45902.1|ARO:3002732|QnrB17 [Citrobacter freundii] ,1,ARG,ARG
+gb|AIL92328.1|ARO:3003175|CARB-19 [Vibrio parahaemolyticus] ,1,ARG,ARG
+gb|AHY03238.1|ARO:3002789|QnrD2 [Salmonella enterica subsp. enterica serovar Hadar] ,0.937619047619048,ARG,ARG
+gb|AAV97952.1|ARO:3001909|CTX-M-47 [Escherichia coli] ,1,ARG,ARG
+gb|CCW43444.1|ARO:3002255|CARB-16 [Psychrobacter maritimus] ,1,ARG,ARG
+gb|AFR46590.1|ARO:3002772|QnrB59 [Citrobacter freundii] ,1,ARG,ARG
+gb|AFU25739.1|ARO:3002351|GES-22 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AET99223.1|ARO:3001977|CTX-M-117 [Escherichia coli] ,1,ARG,ARG
+gb|ADY06444.1|ARO:3001783|OXA-163 [Enterobacter cloacae] ,1,ARG,ARG
+gb|CAJ19616.1|ARO:3002441|OKP-B-8 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|CAJ47137.2|ARO:3001136|SHV-82 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|ABW76138.1|ARO:3001767|OXA-137 [Brachyspira pilosicoli] ,1,ARG,ARG
+gb|ABW76134.1|ARO:3001765|OXA-136 [Brachyspira pilosicoli] ,1,ARG,ARG
+gb|AAA26684.1|ARO:3002829|vgaA [Staphylococcus aureus] ,0.96,ARG,ARG
+gb|AFQ31613.1|ARO:3002357|NDM-7 [Escherichia coli] ,1,ARG,ARG
+gb|KIX81495.1|ARO:3002813|lmrB [Bacillus subtilis] ,0.995555555555556,ARG,ARG
+gb|CAA37052.1|ARO:3002995|ROB-1 [Mannheimia haemolytica] ,1,ARG,ARG
+gb|ACB54703.1|ARO:3002286|VIM-16 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|ABV18113.1|ARO:3001329|mdtG [Escherichia coli O139:H28 str. E24377A] ,0.987,ARG,ARG
+gb|ABF47919.1|ARO:3001631|OXA-96 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AGW16410.1|ARO:3001516|OXA-328 [Acinetobacter calcoaceticus] ,1,ARG,ARG
+gb|AAT90847.1|ARO:3003557|SFB-1 [Shewanella frigidimarina] ,0.925666666666667,ARG,ARG
+gb|ADQ00385.1|ARO:3002136|DHA-7 [Enterobacter cloacae] ,1,ARG,ARG
+gb|AAW81339.1|ARO:3001616|OXA-68 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AAX14802.1|ARO:3000781|adeJ [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AGW16414.1|ARO:3001520|OXA-332 [Acinetobacter calcoaceticus] ,1,ARG,ARG
+gb|AET15272.1|ARO:3003197|aadA25 [Pasteurella multocida 36950] ,1,ARG,ARG
+gb|CAG34107.1|ARO:3002400|OXY-2-5 [Klebsiella oxytoca] ,1,ARG,ARG
+gb|ABQ47844.1|ARO:3000215|mecR1 [Staphylococcus aureus subsp. aureus JH9] ,0.988888888888889,ARG,ARG
+gb|AGW83447.1|ARO:3001536|OXA-349 [Acinetobacter calcoaceticus] ,1,ARG,ARG
+gb|AAA88552.1|ARO:3002541|AAC(3)-VIIa [Streptomyces rimosus] ,0.965714285714286,ARG,ARG
+gb|AAC76296.1|ARO:3000656|AcrS [Escherichia coli str. K-12 substr. MG1655] ,0.897666666666667,ARG,ARG
+gb|AAL27443.1|ARO:3002967|vanXY_in_vanE [Enterococcus faecalis] ,0.8425,ARG,ARG
+gb|AAN52134.1|ARO:3002275|VIM-5 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|ADK35875.1|ARO:3001471|OXA-171 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|CAB82578.1|ARO:3002183|MOX-2 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AAV28215.2|ARO:3001902|CTX-M-40 [Escherichia coli] ,1,ARG,ARG
+gb|CAI30651.2|ARO:3001117|SHV-62 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AAA26742.1|ARO:3001304|ErmS [Streptomyces fradiae] ,0.948571428571429,ARG,ARG
+gb|AEQ59620.1|ARO:3001052|TEM-192 [Klebsiella pneumoniae] Partial,1,ARG,ARG
+gb|AAD46626.1|ARO:3002596|AAC(6')-IIc [Pseudomonas aeruginosa] ,0.933,ARG,ARG
+gb|ABS43151.1|ARO:3000784|cmeB [Campylobacter jejuni subsp. doylei 269.97] ,0.963888888888889,ARG,ARG
+gb|ADT70779.1|ARO:3001805|OXA-198 [Pseudomonas aeruginosa] ,0.98625,ARG,ARG
+gb|ACZ54536.1|ARO:3002342|GES-13 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|AAL40899.1|ARO:3001101|SHV-43 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AAO66446.1|ARO:3001113|SHV-57 [Escherichia coli] ,1,ARG,ARG
+gb|CAC17624.1|ARO:3002517|OCH-4 [Brucella anthropi] ,1,ARG,ARG
+gb|AAU88145.1|ARO:3001764|OXA-63 [Brachyspira pilosicoli] ,0.98,ARG,ARG
+gb|BAP75826.1|ARO:3002225|IMP-34 [Klebsiella oxytoca] ,1,ARG,ARG
+gb|CCP46182.1|ARO:3003035|mfpA [Mycobacterium tuberculosis H37Rv] ,0.882583333333333,ARG,ARG
+gb|AAA20117.1|ARO:3000195|tetB(P) [Clostridium perfringens] ,1,ARG,ARG
+gb|ADA79630.1|ARO:3001037|TEM-171 [Escherichia coli] ,1,ARG,ARG
+gb|CCC86795.1|ARO:3001209|mecC [Staphylococcus aureus subsp. aureus LGA251] ,0.999,ARG,ARG
+gb|AAB41958.1|ARO:3000802|OprJ [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|AAK31368.1|ARO:3002021|CMY-10 [Klebsiella aerogenes] ,1,ARG,ARG
+gb|AAA27471.1|ARO:3000205|tet(X) [Bacteroides fragilis] ,0.978,ARG,ARG
+gb|AAL29435.1|ARO:3000950|TEM-83 [Escherichia coli] ,1,ARG,ARG
+gb|AFQ23967.1|ARO:3001200|SHV-161 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|ABX72044.1|ARO:3002728|QnrB14 [Citrobacter freundii] ,1,ARG,ARG
+gb|ACF32746.1|ARO:3001029|TEM-163 [Escherichia coli] ,1,ARG,ARG
+gb|ADY19254.1|ARO:3002072|CMY-58 [Escherichia coli] ,1,ARG,ARG
+gb|ABD60314.1|ARO:3001005|TEM-142 [Escherichia coli] ,1,ARG,ARG
+gb|AEM97673.1|ARO:3002074|CMY-61 [Escherichia coli] ,0.995555555555556,ARG,ARG
+gb|ACV32634.1|ARO:3001171|SHV-124 [Klebsiella pneumoniae] Partial,1,ARG,ARG
+gb|ADL27532.1|ARO:3001958|CTX-M-99 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AFU25632.1|ARO:3002087|CMY-74 [Citrobacter braakii] ,1,ARG,ARG
+gb|CAA25854.1|ARO:3002659|APH(6)-Ic [Escherichia coli] ,0.892460317460318,ARG,ARG
+gb|CCK86743.1|ARO:3002103|CMY-90 [Citrobacter freundii] ,1,ARG,ARG
+gb|AHL30281.1|ARO:3001569|OXA-383 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AFY98865.1|ARO:3001997|CTX-M-139 [Escherichia coli] ,1,ARG,ARG
+gb|CAA41211.1|ARO:3001400|OXA-5 [Pseudomonas aeruginosa] ,0.988988095238095,ARG,ARG
+gb|CAI43425.1|ARO:3002416|OXY-6-4 [Klebsiella oxytoca] ,1,ARG,ARG
+gb|CAQ03506.1|ARO:3001155|SHV-106 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|CAA71324.1|ARO:3000918|TEM-49 [Escherichia coli] ,1,ARG,ARG
+gb|ABI74447.1|ARO:3001019|TEM-152 [Escherichia coli] ,1,ARG,ARG
+gb|AAC32027.1|ARO:3002817|carA [Streptomyces thermotolerans] ,0.97,ARG,ARG
+gb|AAK18183.1|ARO:3002337|GES-8 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|AAA99505.1|ARO:3002988|bcrB [Bacillus licheniformis] ,0.815444444444445,ARG,ARG
+gb|CAJ77817.2|ARO:3001438|OXA-100 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|CAA62365.1|ARO:3002645|APH(3')-IIb [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|CAA33795.1|ARO:3003563|RCP-1 [Rhodobacter capsulatus] ,0.948130952380953,ARG,ARG
+gb|CAP12358.1|ARO:3002451|OKP-B-18 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|ADM47435.1|ARO:3001695|OXA-134 [Acinetobacter lwoffii] ,1,ARG,ARG
+gb|AEK78851.1|ARO:3002163|FOX-9 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|CAJ47132.2|ARO:3001131|SHV-77 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AFK24647.1|ARO:3002301|VIM-31 [Enterobacter cloacae] ,1,ARG,ARG
+gb|ADM25824.1|ARO:3001178|SHV-134 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AAB58555.1|ARO:3001413|OXA-18 [Pseudomonas aeruginosa] ,0.99,ARG,ARG
+gb|AAZ04368.1|ARO:3002385|BEL-1 [Pseudomonas aeruginosa] ,0.981,ARG,ARG
+gb|BAB36671.1|ARO:3000832|evgA [Escherichia coli O157:H7 str. Sakai] ,0.942083333333333,ARG,ARG
+gb|AGK07369.1|ARO:3001690|OXA-255 [Acinetobacter pittii] ,1,ARG,ARG
+gb|BAD11815.1|ARO:3002593|AAC(6')-Ib-SK [Streptomyces kanamyceticus] ,0.892984126984127,ARG,ARG
+gb|ACV83303.2|ARO:3002713|QnrA7 [Shewanella algae] ,1,ARG,ARG
+gb|ABF47918.1|ARO:3001630|OXA-95 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|PXK69226.1|ARO:3002462|LEN-12 [Klebsiella variicola] ,1,ARG,ARG
+gb|ADX78234.1|ARO:3002297|VIM-27 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AGT59159.1|ARO:3002785|QnrB73 [Citrobacter freundii] ,1,ARG,ARG
+gb|AFO59566.1|ARO:3002226|IMP-35 [Pseudomonas aeruginosa] ,0.99,ARG,ARG
+gb|AAG33665.1|ARO:3001431|OXA-37 [Acinetobacter baumannii] ,0.99625,ARG,ARG
+gb|CAA76793.1|ARO:3000891|TEM-20 [Klebsiella pneumoniae] Partial,1,ARG,ARG
+gb|AFQ23964.1|ARO:3001197|SHV-158 [Klebsiella pneumoniae] Partial,1,ARG,ARG
+gb|AGW16405.1|ARO:3001511|OXA-323 [Acinetobacter calcoaceticus] ,1,ARG,ARG
+gb|AAU25807.1|ARO:3002456|LEN-5 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|CAP12356.2|ARO:3002438|OKP-B-5 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|ACP18864.1|ARO:3001035|TEM-169 [Salmonella enterica subsp. enterica serovar Infantis] Partial,1,ARG,ARG
+gb|ADK73994.1|ARO:3002161|FOX-8 [Escherichia coli] ,1,ARG,ARG
+gb|CAJ19620.1|ARO:3002444|OKP-B-11 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|BAF63422.1|ARO:3001925|CTX-M-64 [Shigella sonnei] ,1,ARG,ARG
+gb|AHL39327.1|ARO:3002099|CMY-86 [Citrobacter freundii] ,1,ARG,ARG
+gb|CAA53242.1|ARO:3001402|OXA-7 [Escherichia coli] ,1,ARG,ARG
+gb|AAA65959.1|ARO:3002962|vanZ_in_vanA_cl [Enterococcus faecium] ,0.846190476190476,ARG,ARG
+gb|CAA11706.1|ARO:3001303|ErmO-srmA [Streptomyces ambofaciens] ,0.99,ARG,ARG
+gb|CAC87665.1|ARO:3000855|CAU-1 [Caulobacter vibrioides] ,0.991,ARG,ARG
+gb|AHA11126.1|ARO:3001550|OXA-363 [Acinetobacter lwoffii] ,1,ARG,ARG
+gb|AAX54694.1|ARO:3001901|CTX-M-39 [Escherichia coli] ,1,ARG,ARG
+gb|AAL05630.1|ARO:3002313|KPC-3 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|CAE18141.1|ARO:3003111|lsaB [Mammaliicoccus sciuri] ,0.9875,ARG,ARG
+gb|AGZ83156.1|ARO:3001547|OXA-360 [Acinetobacter schindleri] ,1,ARG,ARG
+gb|CBH19182.1|ARO:3002057|CMY-46 [Escherichia coli] ,1,ARG,ARG
+gb|AAD22539.1|ARO:3000923|TEM-54 [Escherichia coli] ,1,ARG,ARG
+gb|CCJ32596.1|ARO:3001673|OXA-248 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AAF67494.2|ARO:3002522|novA [Streptomyces niveus] ,0.99,ARG,ARG
+gb|AAS79107.1|ARO:3000998|TEM-134 [Citrobacter koseri] ,1,ARG,ARG
+gb|CAA83855.1|ARO:3000380|FosC [Pseudomonas syringae] ,0.873285714285714,ARG,ARG
+gb|AAO88912.1|ARO:3001895|CTX-M-33 [Escherichia coli] ,1,ARG,ARG
+gb|AIT76115.1|ARO:3002178|MIR-13 [Enterobacter asburiae] ,1,ARG,ARG
+gb|AAT74613.1|ARO:3003676|AAC(6')-Ib' [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|CAJ47136.2|ARO:3001135|SHV-81 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|CAJ32491.1|ARO:3002622|aadA6/aadA10 [Pseudomonas aeruginosa] ,0.9975,ARG,ARG
+gb|BAA03776.1|ARO:3000316|mphA [Escherichia coli] ,0.954,ARG,ARG
+gb|AFU25641.1|ARO:3002085|CMY-72 [Citrobacter freundii] ,1,ARG,ARG
+gb|AAN41427.1|ARO:3001775|OXA-119 [uncultured bacterium] ,1,ARG,ARG
+gb|AFQ23955.1|ARO:3001188|SHV-149 [Klebsiella pneumoniae] Partial,1,ARG,ARG
+gb|ADZ54048.1|ARO:3001766|OXA-192 [Brachyspira pilosicoli] ,1,ARG,ARG
+gb|ABS90365.1|ARO:3001928|CTX-M-67 [Escherichia coli] ,1,ARG,ARG
+gb|AAS13761.1|ARO:3002280|VIM-10 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|CAO82104.1|ARO:3002726|QnrB12 [Citrobacter werkmanii] ,1,ARG,ARG
+gb|AEM44648.1|ARO:3001970|CTX-M-110 [Shigella sp. SH165] Partial,1,ARG,ARG
+gb|ABV71248.1|ARO:3001635|OXA-82 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|CBJ06718.1|ARO:3001042|TEM-177 [Proteus mirabilis] ,1,ARG,ARG
+gb|CAA37806.1|ARO:3002684|catII [Haemophilus influenzae] ,0.988055555555556,ARG,ARG
+gb|ACJ63262.1|ARO:3003107|mef(B) [Escherichia coli] ,0.983333333333333,ARG,ARG
+gb|CAA26235.1|ARO:3003061|vph [Streptomyces vinaceus] ,0.935,ARG,ARG
+gb|ACT66697.1|ARO:3000846|SIM-1 [Acinetobacter bereziniae] ,1,ARG,ARG
+gb|AHA80105.1|ARO:3001841|ACT-20 [Enterobacter hormaechei] ,1,ARG,ARG
+gb|AEV91553.1|ARO:3001713|OXA-214 [Acinetobacter haemolyticus] ,1,ARG,ARG
+gb|ABN49111.1|ARO:3001146|SHV-94 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AER57903.1|ARO:3001500|OXA-251 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|AAG03380.1|ARO:3002703|cmx [Corynebacterium striatum] ,0.951111111111111,ARG,ARG
+gb|BAD89844.2|ARO:3000753|abeM [Acinetobacter baumannii] ,0.978,ARG,ARG
+gb|AAC46343.1|ARO:3002581|AAC(6')-Ib10 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|AGE00988.1|ARO:3002668|rmtG [Klebsiella pneumoniae] ,0.947777777777778,ARG,ARG
+gb|ATC67679.1|ARO:3000838|arlR [Staphylococcus aureus subsp. aureus str. Newman] ,0.936666666666667,ARG,ARG
+gb|CAK12750.1|ARO:3002619|aadA22 [Salmonella enterica subsp. enterica serovar Typhimurium] ,1,ARG,ARG
+gb|ABX72227.1|ARO:3002730|QnrB15 [Citrobacter freundii] ,0.994444444444444,ARG,ARG
+gb|AAB41701.1|ARO:3002526|AAC(2')-Id [Mycolicibacterium smegmatis MC2 155] ,0.903777777777778,ARG,ARG
+gb|CAC43229.1|ARO:3000952|TEM-85 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AAB03413.1|ARO:3003099|cphA2 [Aeromonas hydrophila] ,1,ARG,ARG
+gb|CAJ47135.2|ARO:3001134|SHV-80 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|CAG15145.1|ARO:3001772|OXA-59 [Burkholderia pseudomallei] ,1,ARG,ARG
+gb|AAG07593.1|ARO:3000807|MexH [Pseudomonas aeruginosa PAO1] ,0.97,ARG,ARG
+gb|BAA07082.1|ARO:3001906|CTX-M-44 [Escherichia coli] ,1,ARG,ARG
+gb|CAQ03504.1|ARO:3001337|SHV-99 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|CAA82281.1|ARO:3002379|SME-1 [Serratia marcescens] ,1,ARG,ARG
+gb|BAA78619.1|ARO:3002544|AAC(3)-Xa [Streptomyces griseus] ,0.97875,ARG,ARG
+gb|AHL39340.1|ARO:3001847|ACT-27 [Enterobacter cloacae] ,1,ARG,ARG
+gb|BAA02497.1|ARO:3002250|CARB-12 [Proteus mirabilis] ,1,ARG,ARG
+gb|AEQ73521.1|ARO:3001806|OXA-224 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|AEM66528.1|ARO:3001809|OXA-209 [Riemerella anatipestifer] ,0.974,ARG,ARG
+gb|ADU33193.1|ARO:3002708|QnrA2 [Shewanella algae] ,1,ARG,ARG
+gb|AIY30332.1|ARO:3003161|OXA-423 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|CBB16411.1|ARO:3002056|CMY-45 [Proteus mirabilis] ,1,ARG,ARG
+gb|AAG23871.1|ARO:3001427|OXA-33 [Pseudomonas aeruginosa] Partial,0.954,ARG,ARG
+gb|ABM54870.1|ARO:3001026|TEM-160 [Proteus mirabilis] ,1,ARG,ARG
+gb|WP_063864594.1|ARO:3002367|PER-5 [Providencia rettgeri] ,1,ARG,ARG
+gb|AAC14728.1|ARO:3002603|aadA3 [Plasmid NR79] ,1,ARG,ARG
+gb|AFU25647.1|ARO:3001836|ACT-14 [Enterobacter cloacae] ,1,ARG,ARG
+gb|AAW81358.1|ARO:3001645|OXA-78 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AAU10334.1|ARO:3002628|aad(6) [Streptococcus oralis] Partial,0.971142857142857,ARG,ARG
+gb|AAP08996.1|ARO:3000172|FosB [Bacillus cereus ATCC 14579] ,0.914333333333333,ARG,ARG
+gb|AEO92079.1|ARO:3001483|OXA-205 [Pseudomonas aeruginosa] ,0.96,ARG,ARG
+gb|AEK48094.1|ARO:3001159|SHV-110 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|ABR10839.1|ARO:3002586|AAC(6')-32 [Pseudomonas aeruginosa] ,0.919,ARG,ARG
+gb|AAG45720.1|ARO:3001405|OXA-10 [Escherichia coli] ,1,ARG,ARG
+gb|CAL85435.1|ARO:3001439|OXA-101 [Citrobacter freundii] ,1,ARG,ARG
+gb|AAF34337.1|ARO:3001081|SHV-23 [Klebsiella pneumoniae] Partial,1,ARG,ARG
+gb|ACI28880.1|ARO:3002575|AAC(6')-Iai [Pseudomonas aeruginosa] ,0.9445,ARG,ARG
+gb|AAK32961.1|ARO:3001879|CTX-M-16 [Escherichia coli] ,1,ARG,ARG
+gb|CAH69530.1|ARO:3001798|OXA-74 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|AHY20039.1|ARO:3002009|CTX-M-152 [Kluyvera sp. MRB7] ,1,ARG,ARG
+gb|CAB75346.1|ARO:3000582|L1_BLA [Stenotrophomonas maltophilia] ,0.97625,ARG,ARG
+gb|CBL80615.1|ARO:3001955|CTX-M-95 [Kluyvera ascorbata] ,1,ARG,ARG
+gb|BAM10414.1|ARO:3003039|OprA [Pseudomonas aeruginosa] ,0.99,ARG,ARG
+gb|AAL27446.1|ARO:3002935|vanS_in_vanE_cl [Enterococcus faecalis] ,0.975833333333333,ARG,ARG
+gb|AHW47897.1|ARO:3002122|CMY-111 [Serratia marcescens] ,1,ARG,ARG
+gb|BAD63613.1|ARO:3002816|clbC [Alkalihalobacillus clausii KSM-K16] ,0.986,ARG,ARG
+gb|AIT76100.1|ARO:3002152|DHA-21 [Morganella morganii] ,1,ARG,ARG
+gb|ABN49113.1|ARO:3001147|SHV-95 [Citrobacter freundii] ,1,ARG,ARG
+gb|AAX14803.1|ARO:3000782|adeK [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AAD03492.1|ARO:3002564|AAC(6')-It [Acinetobacter genomosp. 16BJ] ,0.97,ARG,ARG
+gb|ABR18736.1|ARO:3002042|CMY-31 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|CAG25427.1|ARO:3000999|TEM-135 [Salmonella enterica subsp. enterica serovar Typhimurium] ,1,ARG,ARG
+gb|ADP37961.1|ARO:3002068|CMY-57 [Escherichia coli] ,1,ARG,ARG
+gb|ABY79006.1|ARO:3001803|OXA-142 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|BAM76830.1|ARO:3002993|AQU-1 [Aeromonas dhakensis] ,0.97,ARG,ARG
+gb|AIT76095.1|ARO:3001584|OXA-398 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|CCA61905.1|ARO:3001375|TEM-184 [Escherichia coli] ,1,ARG,ARG
+gb|BAA12910.1|ARO:3000318|mphB [Escherichia coli] ,0.9575,ARG,ARG
+gb|AFQ23957.1|ARO:3001190|SHV-151 [Klebsiella pneumoniae] Partial,1,ARG,ARG
+gb|AAG15384.1|ARO:3001086|SHV-28 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AHN07454.1|ARO:3001526|OXA-338 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AEA37904.1|ARO:3003112|lsaC [Streptococcus agalactiae] ,1,ARG,ARG
+gb|AEA41876.1|ARO:3000590|NDM-2 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AIL54055.1|ARO:3001975|CTX-M-115 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|ADZ31262.1|ARO:3001966|CTX-M-106 [Escherichia coli] Partial,1,ARG,ARG
+gb|AFQ23965.1|ARO:3001198|SHV-159 [Klebsiella pneumoniae] Partial,1,ARG,ARG
+gb|ABX71157.1|ARO:3001030|TEM-164 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AIT76101.1|ARO:3002151|DHA-20 [Citrobacter koseri] ,1,ARG,ARG
+gb|AAB05628.1|ARO:3002950|vanX_in_vanB_cl [Enterococcus faecalis] ,0.907666666666667,ARG,ARG
+gb|AEG79634.1|ARO:3001167|SHV-120 [Escherichia coli] ,1,ARG,ARG
+gb|AAR10958.1|ARO:3000995|TEM-131 [Salmonella enterica subsp. enterica serovar Typhimurium] ,0.961,ARG,ARG
+gb|ABC17628.1|ARO:3002719|QnrB5 [Salmonella enterica subsp. enterica serovar Berta] ,1,ARG,ARG
+gb|ACB54702.1|ARO:3002285|VIM-15 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|AHA41501.1|ARO:3002954|vanX_in_vanO_cl [Rhodococcus hoagii] ,0.855833333333333,ARG,ARG
+gb|BAB82500.1|ARO:3000186|tet(M) [Erysipelothrix rhusiopathiae] ,0.99,ARG,ARG
+gb|AAX51234.1|ARO:3001621|OXA-76 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|ACX34099.1|ARO:3001951|CTX-M-91 [Proteus mirabilis] ,1,ARG,ARG
+gb|BAA32494.1|ARO:3000449|FomB [Streptomyces wedmorensis] ,0.976071428571429,ARG,ARG
+gb|AFJ11385.1|ARO:3002666|rmtF [Klebsiella pneumoniae] ,0.975178571428571,ARG,ARG
+gb|AAS13760.1|ARO:3002279|VIM-9 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|AHK51384.1|ARO:3001573|OXA-387 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|ADK35869.1|ARO:3001465|OXA-165 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AAL50725.1|ARO:3002478|LEN-15 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AAG27703.1|ARO:3002273|VIM-3 [Pseudomonas aeruginosa] ,0.99,ARG,ARG
+gb|AFK08541.1|ARO:3002080|CMY-67 [Citrobacter freundii] ,1,ARG,ARG
+gb|AHL30287.1|ARO:3001575|OXA-389 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|CAA39184.1|ARO:3002536|AAC(3)-IIIa [Pseudomonas aeruginosa] ,0.938571428571429,ARG,ARG
+gb|AGV28567.1|ARO:3000559|adeN [Acinetobacter baumannii] ,0.88,ARG,ARG
+gb|AJO16043.1|ARO:3002141|DHA-10 [Morganella morganii] ,1,ARG,ARG
+gb|CAC43230.1|ARO:3000953|TEM-86 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|CCK86741.1|ARO:3001835|ACT-13 [Enterobacter asburiae] ,1,ARG,ARG
+gb|ABA62022.1|ARO:3001913|CTX-M-51 [Escherichia coli] ,1,ARG,ARG
+gb|AHA80106.1|ARO:3001842|ACT-21 [Enterobacter hormaechei] ,1,ARG,ARG
+gb|AGW81558.1|ARO:3002631|spd [Staphylococcus aureus] ,0.991428571428571,ARG,ARG
+gb|ABN51006.1|ARO:3002045|CMY-34 [Citrobacter freundii] ,1,ARG,ARG
+gb|AFR33816.1|ARO:3002223|IMP-32 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AFQ23966.1|ARO:3001199|SHV-160 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|ABR14060.1|ARO:3002838|lnuD [Streptococcus uberis] ,0.9725,ARG,ARG
+gb|AAZ14955.1|ARO:3001905|CTX-M-43 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AAA74437.1|ARO:3000378|MexB [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|CAQ03503.1|ARO:3001336|SHV-98 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AHX39589.1|ARO:3002006|CTX-M-148 [Escherichia coli] ,1,ARG,ARG
+gb|AFB82783.1|ARO:3001396|OXA-1 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|CAC35728.1|ARO:3001424|OXA-29 [Fluoribacter gormanii] ,0.98,ARG,ARG
+gb|ACJ05688.1|ARO:3001830|ACT-7 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AAA87229.1|ARO:3002558|AAC(6')-Ik [Acinetobacter sp. CIP-A165] ,0.870055555555556,ARG,ARG
+gb|AAD52985.1|ARO:3002570|AAC(6')-Iz [Stenotrophomonas maltophilia] ,0.941,ARG,ARG
+gb|AEL79515.1|ARO:3001049|TEM-189 [Escherichia coli] ,1,ARG,ARG
+gb|AEH41427.1|ARO:3002218|IMP-27 [Proteus mirabilis] ,1,ARG,ARG
+gb|AFN88952.1|ARO:3001185|SHV-145 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|BAN04743.1|ARO:3002773|QnrB60 [Citrobacter freundii] ,1,ARG,ARG
+gb|AHA80963.1|ARO:3001361|SHV-178 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|ADY02555.1|ARO:3001963|CTX-M-104 [Escherichia coli] ,1,ARG,ARG
+gb|WP_063866099.1|ARO:3002758|QnrB43 [Escherichia coli] ,1,ARG,ARG
+gb|AAL78281.2|ARO:3002398|OXY-2-3 [Klebsiella oxytoca] ,1,ARG,ARG
+gb|ACH58987.1|ARO:3002510|LRA-3 [uncultured bacterium BLR3] ,0.98,ARG,ARG
+gb|AHA80962.1|ARO:3001362|SHV-179 [Klebsiella pneumoniae] ,0.995555555555556,ARG,ARG
+gb|CAA79966.1|ARO:3003665|NmcR [Enterobacter cloacae] ,0.974222222222222,ARG,ARG
+gb|CAA23892.1|ARO:3002644|APH(3')-IIa [Escherichia coli] ,0.984,ARG,ARG
+gb|ACH58999.1|ARO:3002489|LRA-10 [uncultured bacterium BLR10] ,0.977440476190476,ARG,ARG
+gb|ACH58998.1|ARO:3002486|LRA-7 [uncultured bacterium BLR7] ,1,ARG,ARG
+gb|CAA79967.1|ARO:3003589|NmcA [Enterobacter cloacae] ,1,ARG,ARG
+gb|AND91341.1|ARO:3000856|BJP-1 [Bradyrhizobium diazoefficiens USDA 110] ,0.968888888888889,ARG,ARG
+gb|AAA23033.2|ARO:3000190|tet(O) [Campylobacter jejuni] ,1,ARG,ARG
+gb|AAG03546.1|ARO:3003679|TriA [Pseudomonas aeruginosa PAO1] ,0.99,ARG,ARG
+gb|AAG03548.1|ARO:3003681|TriC [Pseudomonas aeruginosa PAO1] ,1,ARG,ARG
+gb|BAE06007.1|ARO:3003698|mexP [Pseudomonas aeruginosa] ,0.98875,ARG,ARG
+gb|AAG07762.1|ARO:3003030|MexV [Pseudomonas aeruginosa PAO1] ,0.96,ARG,ARG
+gb|ALU64000.1|ARO:3003713|VCC-1 [Vibrio cholerae] ,0.994,ARG,ARG
+gb|AJP77059.1|ARO:3003670|PEDO-1 [Pedobacter sp. SI-33] ,0.987777777777778,ARG,ARG
+gb|AJP77085.1|ARO:3003717|ESP-1 [Chryseobacterium sp. Stok-2] ,1,ARG,ARG
+gb|AFM45990.1|ARO:3004624|QnrS11 [Escherichia coli] ,1,ARG,ARG
+gb|AHN07464.1|ARO:3001534|OXA-346 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AKR53961.1|ARO:3003595|OXA-439 [Escherichia coli] ,1,ARG,ARG
+gb|AGN74946.1|ARO:3003749|salA [Mammaliicoccus sciuri] ,0.99875,ARG,ARG
+gb|ACM47284.1|ARO:3002934|vanS_in_vanD_cl [Enterococcus faecium] ,0.91,ARG,ARG
+gb|ABW91179.1|ARO:3004665|cmlA8 [Pseudomonas aeruginosa] ,0.99,ARG,ARG
+gb|ABS70978.1|ARO:3004621|AAC(3)-IIe [Escherichia coli] ,0.99,ARG,ARG
+gb|AKR53962.1|ARO:3003596|OXA-440 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AIG22447.1|ARO:3002191|MOX-9 [Citrobacter freundii] ,0.97,ARG,ARG
+gb|AAK63041.1|ARO:3004629|AAC(6')-Im [Escherichia coli] ,0.829047619047619,ARG,ARG
+gb|AFP89364.1|ARO:3004633|ADC-67 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|APC93960.1|ARO:3004636|qnrE1 [Klebsiella pneumoniae] ,0.94,ARG,ARG
+gb|NP_862226.1|ARO:3004639|Cstr_tetA [Corynebacterium striatum] ,0.936666666666667,ARG,ARG
+gb|CAI29521.1|ARO:3004640|dfrA15b [Salmonella enterica subsp. enterica] ,0.99,ARG,ARG
+gb|CAB06660.1|ARO:3004644|Pmir_dfrA6 [Proteus mirabilis] ,0.952857142857143,ARG,ARG
+gb|ABO40886.1|ARO:3004645|dfrI [Yersinia ruckeri] ,0.908055555555556,ARG,ARG
+gb|AHF82023.1|ARO:3004647|AQU-2 [Aeromonas hydrophila] ,0.98,ARG,ARG
+gb|CDF47262.1|ARO:3004649|cfr(B) [Clostridioides difficile] ,0.998571428571429,ARG,ARG
+gb|AUD40659.1|ARO:3003852|ADC-6 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|CAK95249.1|ARO:3003856|ADC-12 [Acinetobacter pittii] ,1,ARG,ARG
+gb|AMB19637.1|ARO:3001555|OXA-368 [Aeromonas sobria] ,1,ARG,ARG
+gb|CBL58181.1|ARO:3003918|apmA [Staphylococcus aureus] ,0.929694444444445,ARG,ARG
+gb|CDO61516.1|ARO:3003949|efrB [Enterococcus faecium] Partial,0.97,ARG,ARG
+gb|WP_150823491.1|ARO:3005283|PDC-384 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|ADO96486.1|ARO:3003953|hmrM [Haemophilus influenzae R2846] ,0.98,ARG,ARG
+gb|WP_136512058.1|ARO:3006358|ADC-189 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|EHS19134.1|ARO:3004661|Saur_FosB [Staphylococcus aureus subsp. aureus IS-88] ,0.866666666666667,ARG,ARG
+gb|ASU10319.1|ARO:3004662|MCR-3.3 [Aeromonas veronii] ,1,ARG,ARG
+gb|AAG11411.2|ARO:3004680|APH(3')-VIIIa [Streptomyces rimosus] ,0.949583333333333,ARG,ARG
+gb|APB03218.1|ARO:3003984|BahA [Paenibacillus sp. LC231] ,0.947,ARG,ARG
+gb|APB03220.1|ARO:3003987|VatI [Paenibacillus sp. LC231] ,0.904666666666667,ARG,ARG
+gb|APB03221.1|ARO:3003988|AAC(2')-IIb [Paenibacillus sp. LC231] ,0.978571428571429,ARG,ARG
+gb|AAA27459.1|ARO:3004683|aadS [Transposon Tn4551] ,0.996388888888889,ARG,ARG
+gb|APB03214.1|ARO:3003980|tetA(58) [Paenibacillus sp. LC231] ,0.981111111111111,ARG,ARG
+gb|AAN41430.1|ARO:3001578|OXA-392 [uncultured bacterium] ,1,ARG,ARG
+gb|ADA63498.1|ARO:3004678|rmtE [Escherichia coli] ,0.983571428571429,ARG,ARG
+gb|AKF41839.1|ARO:3003639|OXA-482 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AYP70146.1|ARO:3004870|NDM-27 [Escherichia coli] ,1,ARG,ARG
+gb|ALD03565.1|ARO:3004679|rmtE2 [Escherichia coli] ,0.983571428571429,ARG,ARG
+gb|AIS39034.1|ARO:3001587|OXA-401 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_088245227.1|ARO:3006331|ADC-157 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|QBQ69719.1|ARO:3004720|tet(X4) [Escherichia coli] ,1,ARG,ARG
+gb|AKF41840.1|ARO:3003640|OXA-483 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|CAB61641.1|ARO:3004791|FONA-4 [Serratia fonticola] ,1,ARG,ARG
+gb|ALL27283.1|ARO:3001452|OXA-140 [Klebsiella pneumoniae subsp. pneumoniae] Partial,0.96,ARG,ARG
+gb|WP_001211227.1|ARO:3006332|ADC-158 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|ENX40034.1|ARO:3001753|OXA-298 [Acinetobacter sp. NIPH 3623] ,1,ARG,ARG
+gb|AKI29907.1|ARO:3003602|OXA-446 [Campylobacter jejuni] ,1,ARG,ARG
+gb|AET10444.1|ARO:3004032|tetA(46) [Streptococcus australis] ,0.9745,ARG,ARG
+gb|AAG05913.1|ARO:3004072|OpmB [Pseudomonas aeruginosa PAO1] ,1,ARG,ARG
+gb|ALH22601.1|ARO:3000620|adeL [Acinetobacter baumannii] ,0.988,ARG,ARG
+gb|ABG77965.1|ARO:3004042|Eclo_acrA [Enterobacter cloacae] ,0.98,ARG,ARG
+gb|ALV80601.1|ARO:3003801|bcr-1 [Pseudomonas aeruginosa] ,0.946130952380952,ARG,ARG
+gb|ABX45062.1|ARO:3001445|OXA-123 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AHH86051.1|ARO:3004063|EdeQ [Brevibacillus brevis] ,0.747365079365079,ARG,ARG
+gb|AAN28945.1|ARO:3003785|Ctra_murA_FOF [Chlamydia trachomatis] ,0.89025,ARG,ARG
+gb|ABX45063.1|ARO:3001446|OXA-124 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AAT68582.1|ARO:3004806|GOB-14 [Elizabethkingia meningoseptica] ,1,ARG,ARG
+gb|AIG20028.1|ARO:3004745|MIR-23 [Enterobacter cloacae] ,0.99,ARG,ARG
+gb|ANJ78206.1|ARO:3004343|PDC-80 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|ACF70723.1|ARO:3004103|QepA2 [Escherichia coli] ,1,ARG,ARG
+gb|ENX18112.1|ARO:3001757|OXA-302 [Acinetobacter sp. CIP 64.2] ,0.998888888888889,ARG,ARG
+gb|AKI29914.1|ARO:3003606|OXA-450 [Campylobacter coli] ,1,ARG,ARG
+gb|EGP45232.2|ARO:3004143|AxyX [Achromobacter insuavis AXX-A] ,0.97,ARG,ARG
+gb|ABX45065.1|ARO:3001448|OXA-126 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AQX82857.1|ARO:3004185|mecD [Macrococcus caseolyticus] ,0.9725,ARG,ARG
+gb|CAD31707.1|ARO:3002691|Sent_cmlA [Salmonella enterica subsp. enterica serovar Typhimurium] ,0.941111111111111,ARG,ARG
+gb|AAR20596.1|ARO:3004189|Bla2 [Bacillus anthracis] ,0.9675,ARG,ARG
+gb|AAY53478.1|ARO:3004213|GOB-18 [Elizabethkingia meningoseptica] ,0.998571428571429,ARG,ARG
+gb|BAD59497.1|ARO:3000501|rpoB2 [Nocardia farcinica IFM 10152] ,0.970571428571429,ARG,ARG
+gb|CAK95248.2|ARO:3003857|ADC-13 [Acinetobacter pittii] ,1,ARG,ARG
+gb|AFI56570.1|ARO:3003879|ADC-61 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|ALA14811.1|ARO:3003882|ADC-76 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|ALA14813.1|ARO:3003884|ADC-78 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AKR18018.1|ARO:3004341|PDC-78 [Pseudomonas aeruginosa] Partial,1,ARG,ARG
+gb|AKR18027.1|ARO:3004350|PDC-87 [Pseudomonas aeruginosa] Partial,1,ARG,ARG
+gb|AKR18029.1|ARO:3004352|PDC-89 [Pseudomonas aeruginosa] Partial,1,ARG,ARG
+gb|AOQ26572.1|ARO:3004362|OXA-535 [Shewanella sp.] ,0.99,ARG,ARG
+gb|EOQ63861.1|ARO:3001725|OXA-269 [Acinetobacter calcoaceticus ANC 3811] ,1,ARG,ARG
+gb|CAA63498.2|ARO:3004458|Efae_ACT_CHL [Enterococcus faecalis] ,0.952888888888889,ARG,ARG
+gb|NP_249397.1|ARO:3002679|Paer_catB7 [Pseudomonas aeruginosa PAO1] ,0.908,ARG,ARG
+gb|SUA76968.1|ARO:3001456|OXA-151 [Pandoraea pnomenusa] ,1,ARG,ARG
+gb|AKI29917.1|ARO:3003608|OXA-452 [Campylobacter jejuni] ,1,ARG,ARG
+gb|EOQ72432.1|ARO:3001727|OXA-271 [Acinetobacter lactucae] ,1,ARG,ARG
+gb|APY23862.1|ARO:3004738|ARL-5 [Staphylococcus arlettae] ,1,ARG,ARG
+gb|AAF89152.1|ARO:3004809|GOB-2 [Elizabethkingia meningoseptica] Partial,1,ARG,ARG
+gb|ENW16915.1|ARO:3001728|OXA-272 [Acinetobacter pittii ATCC 19004 = CIP 70.29] ,1,ARG,ARG
+gb|ATL95930.1|ARO:3003616|OXA-460 [Campylobacter jejuni] ,1,ARG,ARG
+gb|ENW12288.1|ARO:3001729|OXA-273 [Acinetobacter pittii ANC 3678] ,1,ARG,ARG
+gb|AJD07401.1|ARO:3001605|OXA-414 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AAF89149.1|ARO:3004811|GOB-4 [Elizabethkingia meningoseptica] Partial,1,ARG,ARG
+gb|ALA99189.1|ARO:3001460|OXA-155 [Pandoraea sputorum] ,1,ARG,ARG
+gb|WP_063862927.1|ARO:3003121|OXA-430 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AAF89148.1|ARO:3004813|GOB-6 [Elizabethkingia meningoseptica] Partial,1,ARG,ARG
+gb|WP_109791192.1|ARO:3005281|PDC-258 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_017816757.1|ARO:3006294|ADC-116 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AVR61040.1|ARO:3004854|CMY-136 [Escherichia coli] ,1,ARG,ARG
+gb|EPF70268.1|ARO:3004478|OXA-665 [Acinetobacter rudis CIP 110305] ,1,ARG,ARG
+gb|OWG16436.1|ARO:3004489|OXA-663 [Klebsiella pneumoniae BIDMC 35] ,1,ARG,ARG
+gb|AJG01375.1|ARO:3003120|OXA-429 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AAL85333.1|ARO:3004773|CKO-1 [Citrobacter koseri] ,0.985833333333333,ARG,ARG
+gb|ALC79286.1|ARO:3003627|OXA-471 [Brachyspira pilosicoli] ,1,ARG,ARG
+gb|AFI56422.1|ARO:3004777|CMH-1 [Enterobacter cloacae] ,1,ARG,ARG
+gb|ABY55281.1|ARO:3004498|dfrB4 [Escherichia coli] ,0.94227380952381,ARG,ARG
+gb|AJG01378.1|ARO:3003125|OXA-432 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|ALC79288.1|ARO:3003629|OXA-473 [Brachyspira pilosicoli] ,1,ARG,ARG
+gb|ALC79289.1|ARO:3003631|OXA-474 [Brachyspira pilosicoli] ,1,ARG,ARG
+gb|AZA07954.1|ARO:3004841|LEN-38 [Klebsiella variicola subsp. tropica] ,1,ARG,ARG
+gb|AUN87920.1|ARO:3004500|MCR-3.11 [Escherichia coli] ,1,ARG,ARG
+gb|AST36140.1|ARO:3004503|MCR-3.6 [Aeromonas allosaccharophila] ,1,ARG,ARG
+gb|ATQ63376.1|ARO:3004504|MCR-3.10 [Aeromonas caviae] ,1,ARG,ARG
+gb|AST36141.1|ARO:3004510|MCR-3.7 [Aeromonas media] ,1,ARG,ARG
+gb|APM87143.1|ARO:3004515|MCR-1.4 [Escherichia coli] ,1,ARG,ARG
+gb|AKL59536.1|ARO:3003593|OXA-437 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|CAA40897.1|ARO:3004548|dfrA9 [Escherichia coli] ,0.819,ARG,ARG
+gb|WP_145850033.1|ARO:3006365|ADC-196 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AJE61443.1|ARO:3002361|NDM-11 [Escherichia coli] ,1,ARG,ARG
+gb|CAT00035.1|ARO:3004551|dfrA28 [Aeromonas hydrophila] ,0.992857142857143,ARG,ARG
+gb|ANN23980.1|ARO:3004554|dfrA29 [Escherichia coli] ,0.98625,ARG,ARG
+gb|ACZ52983.1|ARO:3004555|dfrA32 [Salmonella enterica] ,0.989583333333333,ARG,ARG
+gb|AVX51087.1|ARO:3004559|CAM-1 [Pseudomonas aeruginosa] ,0.934166666666667,ARG,ARG
+gb|AWN09461.1|ARO:3004571|PNGM-1 [uncultured bacterium] ,0.973833333333333,ARG,ARG
+gb|BAH63252.1|ARO:3004583|Kpne_KpnF [Klebsiella pneumoniae subsp. pneumoniae NTUH-K2044] ,0.792527777777778,ARG,ARG
+gb|AKQ05898.1|ARO:3004590|tet(54) [uncultured bacterium] ,0.945952380952381,ARG,ARG
+gb|AKQ05899.1|ARO:3004591|tet(55) [uncultured bacterium] ,0.904285714285714,ARG,ARG
+gb|AHN07463.1|ARO:3001533|OXA-345 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AAL86999.1|ARO:3004782|ERP-1 [Erwinia persicina] ,0.985833333333333,ARG,ARG
+gb|AWI33311.1|ARO:3004865|NDM-22 [Enterobacter cloacae] ,1,ARG,ARG
+gb|AAC44316.1|ARO:3005010|qacEdelta1 [Pseudomonas aeruginosa] ,0.867690476190476,ARG,ARG
+gb|BAX00166.1|ARO:3005027|FRI-4 [Enterobacter asburiae] ,1,ARG,ARG
+gb|BBJ65425.1|ARO:3005032|FRI-9 [Enterobacter asburiae] ,1,ARG,ARG
+gb|ATX60370.1|ARO:3005033|FLC-1 [Enterobacter cloacae] ,0.97,ARG,ARG
+gb|AKR53960.1|ARO:3003649|CTX-M-165 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AIG19992.1|ARO:3005039|PDC-55 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|CDO13836.1|ARO:3005044|OmpA [Klebsiella pneumoniae] ,0.955,ARG,ARG
+gb|OOS23853.1|ARO:3005073|ROB-3 [Moraxella pluranimalium] ,1,ARG,ARG
+gb|QEE23059.1|ARO:3005060|OXA-837 [Cupriavidus gilardii] ,1,ARG,ARG
+gb|AAG06466.1|ARO:3005064|cprS [Pseudomonas aeruginosa PAO1] ,1,ARG,ARG
+gb|PNP96721.1|ARO:3005075|ROB-5 [Moraxella sp. RCAD0137] ,1,ARG,ARG
+gb|MWQ02887.1|ARO:3005080|ROB-10 [Glaesserella parasuis] ,1,ARG,ARG
+gb|BAD88719.1|ARO:3005084|dfrA31 [Vibrio cholerae O1] ,0.99,ARG,ARG
+gb|AAZ42322.1|ARO:3005098|qacL [Vibrio cholerae] ,0.898630952380953,ARG,ARG
+gb|WP_071766621.1|ARO:3005112|AAC(6')-Ib-cr3 [Aeromonas media] ,0.99,ARG,ARG
+gb|WP_063840320.1|ARO:3005116|AAC(6')-Ib-cr6 [Escherichia coli] ,1,ARG,ARG
+gb|AZK52946.1|ARO:3005118|AAC(6')-Ib-cr8 [Salmonella enterica subsp. enterica serovar Derby] ,1,ARG,ARG
+gb|AIG20003.1|ARO:3005126|PDC-66 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|AIG19988.1|ARO:3005129|PDC-51 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|QFZ95817.1|ARO:3005131|NDM-29 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|ACX31161.1|ARO:3005132|PDC-11 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|AIG20009.1|ARO:3005152|PDC-72 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|AIG20006.1|ARO:3005153|PDC-69 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|CBZ41773.1|ARO:3005155|PDC-23 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_032494240.1|ARO:3002119|CMY-107 [Escherichia coli] ,1,ARG,ARG
+gb|WP_190259774.1|ARO:3005177|CMY-173 [Escherichia coli] ,1,ARG,ARG
+gb|WP_068981608.1|ARO:3006281|ADC-101 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_109545065.1|ARO:3005187|CMY-161 [Escherichia coli] ,1,ARG,ARG
+gb|WP_148044407.1|ARO:3005189|CMY-166 [Escherichia coli] ,1,ARG,ARG
+gb|WP_085562395.1|ARO:3005192|CMY-148 [Escherichia coli] ,1,ARG,ARG
+gb|WP_111672906.1|ARO:3005193|CMY-163 [Escherichia coli] ,1,ARG,ARG
+gb|WP_063859763.1|ARO:3003132|CMY-124 [Citrobacter freundii complex] ,1,ARG,ARG
+gb|WP_122630838.1|ARO:3005211|SHV-201 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WP_072081993.1|ARO:3005214|SHV-197 [Escherichia coli] ,1,ARG,ARG
+gb|WP_122630871.1|ARO:3005215|SHV-216 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AIZ48988.1|ARO:3003129|CMY-121 [Escherichia coli] ,1,ARG,ARG
+gb|WP_101244938.1|ARO:3006340|ADC-168 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_001211212.1|ARO:3006341|ADC-169 [Acinetobacter baumannii] ,1,ARG,ARG
+"gb|WP_080699425.1|ARO:3005260|TEM-229 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",1,ARG,ARG
+gb|AKO62864.1|ARO:3003135|CMY-127 [Citrobacter freundii] ,1,ARG,ARG
+gb|CCK86742.1|ARO:3002102|CMY-89 [Citrobacter freundii] ,1,ARG,ARG
+gb|APC23883.1|ARO:3005219|CMY-144 [Citrobacter freundii] ,1,ARG,ARG
+gb|WP_109232473.1|ARO:3005224|SHV-220 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WP_094009815.1|ARO:3005232|SHV-199 [Escherichia coli] ,1,ARG,ARG
+gb|WP_122630879.1|ARO:3005233|SHV-227 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WP_063864669.1|ARO:3005237|SHV-1b-b [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WP_122630873.1|ARO:3005238|SHV-218 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WP_122630877.1|ARO:3005241|SHV-225 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AZK35803.1|ARO:3005244|ADC-181 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AZK35805.1|ARO:3005246|ADC-183 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_122630872.1|ARO:3005250|SHV-217 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WP_148044474.1|ARO:3000909|TEM-39 [Escherichia coli] ,1,ARG,ARG
+gb|WP_063864901.1|ARO:3001389|TEM-212 [Providencia stuartii] ,1,ARG,ARG
+gb|WP_110174956.1|ARO:3005266|TEM-235 [mixed culture bacterium PE_gF3SD01_32] ,1,ARG,ARG
+gb|WP_148044473.1|ARO:3005272|TEM-242 [Providencia stuartii] ,1,ARG,ARG
+gb|WP_197749416.1|ARO:3005273|TEM-243 [Escherichia coli] ,1,ARG,ARG
+gb|WP_058169941.1|ARO:3005274|PDC-225 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_109791198.1|ARO:3005284|PDC-264 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_023874922.1|ARO:3005292|PDC-19b [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_109791204.1|ARO:3005296|PDC-272 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_058161279.1|ARO:3005300|PDC-207 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_111672904.1|ARO:3005307|PDC-292 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|OPD39435.1|ARO:3005318|OXA-543 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_122630881.1|ARO:3005319|OXA-681 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_148044422.1|ARO:3005322|OXA-835 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|AYR04937.1|ARO:3005371|KPC-39 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WP_190259776.1|ARO:3005330|OXA-931 [Acinetobacter bereziniae] ,1,ARG,ARG
+gb|WP_140423316.1|ARO:3005338|OXA-648 [Acinetobacter lwoffii] ,1,ARG,ARG
+gb|WP_039902635.1|ARO:3005339|OXA-646 [Acinetobacter lwoffii] ,1,ARG,ARG
+gb|WP_109545071.1|ARO:3005340|OXA-649 [Acinetobacter bereziniae] ,0.99875,ARG,ARG
+gb|WP_164461290.1|ARO:3005341|OXA-897 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_063864112.1|ARO:3005343|OXA-499 [Acinetobacter pittii] ,1,ARG,ARG
+gb|WP_000949574.1|ARO:3005348|DfrA36 [Escherichia coli] ,0.91125,ARG,ARG
+gb|WP_197749399.1|ARO:3005349|DfrA38 [Acinetobacter baumannii] ,0.97,ARG,ARG
+gb|WP_071846200.1|ARO:3005350|DfrB9 [Enterobacter cloacae] ,0.943333333333333,ARG,ARG
+gb|WP_068981610.1|ARO:3006283|ADC-103 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|AOR05747.1|ARO:3005359|KPC-27 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|APG42690.1|ARO:3005361|KPC-28 [Escherichia coli] ,1,ARG,ARG
+gb|AWR93230.1|ARO:3005367|KPC-35 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AXC08545.1|ARO:3005368|KPC-36 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|QED08959.1|ARO:3005377|KPC-46 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|QFX75995.1|ARO:3005378|KPC-49 [Escherichia coli] ,1,ARG,ARG
+gb|WP_150823454.1|ARO:3006369|ADC-200 [Acinetobacter baumannii] ,1,ARG,ARG
+"gb|WP_063857697.1|ARO:3006229|ACC-1b [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",0.97,ARG,ARG
+gb|WP_045309142.1|ARO:3006242|ACT-47 [Enterobacter] ,1,ARG,ARG
+"gb|WP_045286607.1|ARO:3006245|ACT-50 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",1,ARG,ARG
+gb|WP_032644152.1|ARO:3006248|ACT-53 [Enterobacter cloacae complex] ,1,ARG,ARG
+gb|WP_099156056.1|ARO:3006249|ACT-54 [Enterobacter cloacae complex] ,1,ARG,ARG
+gb|WP_112792421.1|ARO:3006254|ACT-59 [Enterobacter hormaechei] ,1,ARG,ARG
+gb|WP_111967096.1|ARO:3006257|ACT-62 [Enterobacter cloacae complex] ,1,ARG,ARG
+gb|WP_032625176.1|ARO:3006261|ACT-66 [Enterobacter hormaechei] ,1,ARG,ARG
+gb|WP_048209719.1|ARO:3006264|ACT-69 [Enterobacter cloacae complex] ,1,ARG,ARG
+gb|WP_047364854.1|ARO:3006265|ACT-70 [Enterobacter cloacae complex] ,1,ARG,ARG
+gb|WP_152315464.1|ARO:3006267|ACT-73 [Enterobacter cloacae] ,1,ARG,ARG
+gb|WP_032652275.1|ARO:3006268|ACT-74 [Enterobacter cloacae complex] ,1,ARG,ARG
+gb|WP_164461280.1|ARO:3006272|ACT-78 [Enterobacter cloacae] ,1,ARG,ARG
+gb|WP_164461282.1|ARO:3006274|ACT-80 [Enterobacter cloacae] ,1,ARG,ARG
+gb|WP_164461283.1|ARO:3006275|ACT-81 [Enterobacter cloacae] ,1,ARG,ARG
+gb|WP_005068074.1|ARO:3006307|ADC-132 [Acinetobacter] ,1,ARG,ARG
+gb|WP_032062810.1|ARO:3006316|ADC-141 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_039258389.1|ARO:3006320|ADC-146 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_001211233.1|ARO:3006326|ADC-152 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_032071188.1|ARO:3006345|ADC-173 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_001211208.1|ARO:3006347|ADC-175 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_001159761.1|ARO:3006348|ADC-176 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_114699271.1|ARO:3006351|ADC-179 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_150823456.1|ARO:3006371|ADC-202 [Acinetobacter pittii] ,1,ARG,ARG
+gb|WP_150823460.1|ARO:3006377|ADC-208 [Acinetobacter pittii] ,1,ARG,ARG
+gb|WP_078216190.1|ARO:3006387|ADC-218 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_160164835.1|ARO:3006397|ADC-228 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_001211198.1|ARO:3006411|ADC-241 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_047481394.1|ARO:3006412|ADC-242 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_001211200.1|ARO:3006419|ADC-249 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_086399847.1|ARO:3006422|ADC-252 [Acinetobacter pittii] ,1,ARG,ARG
+gb|WP_001211232.1|ARO:3006432|ADC-52 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_063857807.1|ARO:3006434|ADC-54 [Acinetobacter baumannii] ,1,ARG,ARG
+"gb|WP_068981617.1|ARO:3006442|ADC-85 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",1,ARG,ARG
+gb|WP_068981621.1|ARO:3006447|ADC-90 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_068981622.1|ARO:3006448|ADC-91 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_068981623.1|ARO:3006449|ADC-92 [Acinetobacter baumannii] ,0.995714285714286,ARG,ARG
+gb|WP_068981629.1|ARO:3006455|ADC-98 [Acinetobacter baumannii] ,0.997321428571429,ARG,ARG
+"gb|WP_026025287.1|ARO:3006894|ALI-1 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",1,ARG,ARG
+"gb|WP_065597326.1|ARO:3006895|ALI-2 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",0.950666666666667,ARG,ARG
+"gb|WP_041449074.1|ARO:3006896|ANA-1 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",0.955138888888889,ARG,ARG
+gb|WP_065158950.1|ARO:3006154|BEL-4 [Pseudomonas aeruginosa] ,0.981,ARG,ARG
+gb|WP_069214019.1|ARO:3005536|BlaB-23 [Elizabethkingia meningoseptica] ,1,ARG,ARG
+"gb|WP_078704370.1|ARO:3005537|BlaB-24 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",1,ARG,ARG
+"gb|WP_065083535.1|ARO:3005539|BlaB-26 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",1,ARG,ARG
+gb|WP_087094142.1|ARO:3005544|BlaB-30 [Elizabethkingia anophelis] ,1,ARG,ARG
+gb|WP_065161001.1|ARO:3005547|BlaB-33 [Elizabethkingia anophelis] ,1,ARG,ARG
+gb|WP_042771632.1|ARO:3005561|CARB-25 [Vibrio parahaemolyticus] ,0.99,ARG,ARG
+gb|WP_025816575.1|ARO:3005574|CARB-40 [Vibrio parahaemolyticus] ,1,ARG,ARG
+gb|WP_179284317.1|ARO:3005588|CARB-54 [Proteus mirabilis] ,1,ARG,ARG
+gb|WP_009901927.1|ARO:3006904|CDD-1 [Clostridioides difficile] ,0.98,ARG,ARG
+gb|WP_063865204.1|ARO:3006224|CepA-29 [Bacteroides fragilis] ,0.979944444444444,ARG,ARG
+gb|WP_032579291.1|ARO:3006225|CepA-44 [Bacteroides fragilis] ,0.972444444444444,ARG,ARG
+gb|WP_063843236.1|ARO:3006907|CfiA11 [Bacteroides fragilis] ,1,ARG,ARG
+gb|WP_085562383.1|ARO:3006911|CfiA19 [Bacteroides fragilis] ,1,ARG,ARG
+gb|WP_046887417.1|ARO:3006857|CMH-5 [Enterobacter cloacae] ,1,ARG,ARG
+gb|WP_032948363.1|ARO:3002121|CMY-109 [Citrobacter freundii] ,1,ARG,ARG
+gb|WP_200302238.1|ARO:3006463|CMY-174 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WP_004384957.1|ARO:3006870|CSA-2 [Cronobacter sakazakii] ,0.99875,ARG,ARG
+"gb|WP_063859920.1|ARO:3006871|CSP-1 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",0.98,ARG,ARG
+gb|WP_156404649.1|ARO:3002001|CTX-M-143 [Escherichia coli] ,1,ARG,ARG
+gb|WP_063859959.1|ARO:3002007|CTX-M-150 [Escherichia coli] ,1,ARG,ARG
+gb|WP_110093562.1|ARO:3002011|CTX-M-154 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WP_063859976.1|ARO:3005592|CTX-M-169 [Escherichia coli] ,1,ARG,ARG
+gb|WP_063859998.1|ARO:3005596|CTX-M-173 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WP_063860019.1|ARO:3005600|CTX-M-177 [Enterobacter cloacae] ,1,ARG,ARG
+gb|WP_063860036.1|ARO:3005605|CTX-M-182 [Escherichia coli] ,1,ARG,ARG
+gb|WP_064511491.1|ARO:3005607|CTX-M-184 [Escherichia coli] ,1,ARG,ARG
+gb|WP_065419569.1|ARO:3005609|CTX-M-186 [Escherichia coli] ,1,ARG,ARG
+gb|WP_077767291.1|ARO:3005617|CTX-M-194 [Escherichia coli] ,1,ARG,ARG
+gb|WP_077767293.1|ARO:3005619|CTX-M-196 [Escherichia coli] ,1,ARG,ARG
+gb|WP_109545062.1|ARO:3005633|CTX-M-210 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WP_109545063.1|ARO:3005634|CTX-M-211 [Escherichia coli] ,1,ARG,ARG
+gb|WP_109791211.1|ARO:3005640|CTX-M-217 [Providencia stuartii] ,1,ARG,ARG
+gb|WP_110092882.1|ARO:3005642|CTX-M-219 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WP_156404650.1|ARO:3005653|CTX-M-230 [Escherichia coli] ,1,ARG,ARG
+gb|WP_156404653.1|ARO:3005656|CTX-M-233 [Escherichia coli] ,1,ARG,ARG
+gb|WP_204376225.1|ARO:3005666|CTX-M-244 [Escherichia coli] ,1,ARG,ARG
+gb|WP_063860108.1|ARO:3002154|DHA-23 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WP_063860114.1|ARO:3006465|DHA-24 [Klebsiella oxytoca] ,1,ARG,ARG
+gb|WP_109545068.1|ARO:3006467|DHA-26 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WP_114999921.1|ARO:3005462|EBR-4 [Empedobacter falsenii] ,0.9975,ARG,ARG
+gb|WP_063860233.1|ARO:3006875|EC-14 [Escherichia coli] ,1,ARG,ARG
+"gb|WP_122630822.1|ARO:3006884|EFM-1 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",0.96875,ARG,ARG
+"gb|WP_122630823.1|ARO:3006886|EVM-1 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",0.986666666666667,ARG,ARG
+"gb|WP_096807445.1|ARO:3006473|FOX-15 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",1,ARG,ARG
+gb|WP_085562419.1|ARO:3006162|GES-33 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_111273849.1|ARO:3006165|GES-36 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_148044413.1|ARO:3006171|GES-42 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_188331869.1|ARO:3006174|GES-45 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_204376227.1|ARO:3006889|GMB-1 [Citrobacter freundii] ,0.97,ARG,ARG
+gb|WP_069213816.1|ARO:3005676|GOB-27 [Elizabethkingia meningoseptica] ,1,ARG,ARG
+"gb|WP_059323095.1|ARO:3005686|GOB-37 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",1,ARG,ARG
+gb|WP_058879139.1|ARO:3005687|GOB-38 [Elizabethkingia anophelis] ,1,ARG,ARG
+gb|WP_034845394.1|ARO:3005689|GOB-40 [Elizabethkingia anophelis] ,1,ARG,ARG
+gb|WP_078793281.1|ARO:3005693|GOB-44 [Elizabethkingia meningoseptica] ,1,ARG,ARG
+gb|WP_122630834.1|ARO:3006926|GRD33-1 [uncultured bacterium] ,0.98875,ARG,ARG
+gb|WP_094009816.1|ARO:3006180|IMI-16 [Enterobacter cloacae] ,1,ARG,ARG
+gb|WP_136512067.1|ARO:3006182|IMI-18 [Enterobacter cloacae] ,1,ARG,ARG
+gb|WP_204376228.1|ARO:3006185|IMI-21 [Enterobacter asburiae] ,0.978809523809524,ARG,ARG
+gb|WP_085562405.1|ARO:3001862|IMI-5 [Enterobacter cloacae] ,0.98,ARG,ARG
+gb|WP_136512068.1|ARO:3002230|IMP-39 [Pseudomonas aeruginosa] ,0.97,ARG,ARG
+gb|WP_136512069.1|ARO:3002237|IMP-46 [Pseudomonas putida] ,1,ARG,ARG
+gb|WP_065419570.1|ARO:3005468|IMP-61 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_071593225.1|ARO:3005470|IMP-63 [Pseudomonas] ,1,ARG,ARG
+"gb|WP_071593226.1|ARO:3005471|IMP-64 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",1,ARG,ARG
+gb|WP_099156051.1|ARO:3005475|IMP-69 [Providencia] ,1,ARG,ARG
+gb|WP_148044417.1|ARO:3005488|IMP-83 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_188331870.1|ARO:3005491|IMP-88 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_052769157.1|ARO:3005493|IND-16 [Chryseobacterium] ,0.99,ARG,ARG
+gb|WP_063860711.1|ARO:3003145|KPC-21 [Escherichia coli] ,1,ARG,ARG
+gb|WP_179284322.1|ARO:3006188|KPC-59 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WP_188331875.1|ARO:3006200|KPC-75 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WP_194293136.1|ARO:3006202|KPC-77 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WP_197749403.1|ARO:3006203|KPC-78 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WP_104531868.1|ARO:3006939|LHK-5 [Laribacter hongkongensis] ,1,ARG,ARG
+gb|WP_010798607.1|ARO:3006943|LUT-1 [Pseudomonas] ,1,ARG,ARG
+"gb|WP_063860831.1|ARO:3006947|LUT-5 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",1,ARG,ARG
+gb|WP_099156057.1|ARO:3006862|MIR-22 [Enterobacter cloacae complex] ,1,ARG,ARG
+gb|WP_197749405.1|ARO:3005700|NDM-30 [Klebsiella oxytoca] ,1,ARG,ARG
+gb|WP_087771722.1|ARO:3006147|OKP-B-34 [Klebsiella] ,1,ARG,ARG
+gb|WP_060655783.1|ARO:3006148|OKP-B-36 [Klebsiella quasipneumoniae] ,1,ARG,ARG
+gb|WP_049003700.1|ARO:3006150|OKP-B-41 [Klebsiella quasipneumoniae] ,1,ARG,ARG
+gb|WP_048324114.1|ARO:3006151|OKP-B-45 [Klebsiella quasipneumoniae] ,1,ARG,ARG
+"gb|WP_136034107.1|ARO:3006152|OKP-C-1 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",1,ARG,ARG
+"gb|WP_080897395.1|ARO:3006153|OKP-D-1 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",1,ARG,ARG
+"gb|WP_063860935.1|ARO:3006961|ORN-5 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",1,ARG,ARG
+gb|WP_006384924.1|ARO:3005702|OXA-114b [Achromobacter xylosoxidans] ,1,ARG,ARG
+gb|WP_054437016.1|ARO:3005710|OXA-114j [Achromobacter xylosoxidans] ,1,ARG,ARG
+gb|WP_136512074.1|ARO:3005714|OXA-114n [Achromobacter xylosoxidans] ,1,ARG,ARG
+gb|WP_076412384.1|ARO:3005715|OXA-114p [Achromobacter xylosoxidans] ,1,ARG,ARG
+gb|WP_136512075.1|ARO:3005716|OXA-114q [Achromobacter xylosoxidans] ,1,ARG,ARG
+gb|WP_136512077.1|ARO:3005718|OXA-114s [Achromobacter xylosoxidans] ,1,ARG,ARG
+gb|WP_136512082.1|ARO:3005723|OXA-114x [Achromobacter xylosoxidans] ,1,ARG,ARG
+gb|WP_015649877.1|ARO:3001581|OXA-395 [Pseudomonas] ,1,ARG,ARG
+"gb|WP_094009804.1|ARO:3005745|OXA-515 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",1,ARG,ARG
+gb|WP_068981640.1|ARO:3005755|OXA-525 [Acinetobacter baumannii] ,1,ARG,ARG
+"gb|WP_068981641.1|ARO:3005756|OXA-526 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",1,ARG,ARG
+gb|WP_068981644.1|ARO:3005759|OXA-529 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_068981647.1|ARO:3005762|OXA-532 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_068611377.1|ARO:3005763|OXA-533 [Acinetobacter pittii] ,1,ARG,ARG
+gb|WP_070064536.1|ARO:3005766|OXA-537 [Acinetobacter schindleri] ,0.99,ARG,ARG
+gb|WP_109545048.1|ARO:3005768|OXA-542 [Acinetobacter pittii] ,0.99,ARG,ARG
+gb|WP_087587945.1|ARO:3005770|OXA-546 [Shewanella xiamenensis] ,1,ARG,ARG
+gb|WP_085562403.1|ARO:3005771|OXA-547 [Shewanella] ,1,ARG,ARG
+"gb|WP_087587941.1|ARO:3005774|OXA-550 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",1,ARG,ARG
+"gb|WP_087587944.1|ARO:3005777|OXA-553 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",1,ARG,ARG
+gb|WP_085562408.1|ARO:3005778|OXA-554 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_102607461.1|ARO:3005793|OXA-569 [Ralstonia insidiosa] ,1,ARG,ARG
+gb|WP_104009853.1|ARO:3005796|OXA-575 [Acinetobacter haemolyticus] ,1,ARG,ARG
+gb|WP_002812372.1|ARO:3005799|OXA-578 [Campylobacter] ,1,ARG,ARG
+gb|WP_109545095.1|ARO:3005809|OXA-588 [Campylobacter jejuni] ,1,ARG,ARG
+gb|WP_109545103.1|ARO:3005811|OXA-590 [Campylobacter jejuni] ,1,ARG,ARG
+gb|WP_002824679.1|ARO:3005816|OXA-595 [Campylobacter] ,1,ARG,ARG
+gb|WP_109545094.1|ARO:3005821|OXA-600 [Campylobacter jejuni] ,1,ARG,ARG
+gb|WP_053921012.1|ARO:3005824|OXA-603 [Campylobacter jejuni] ,1,ARG,ARG
+gb|WP_052788483.1|ARO:3005832|OXA-611 [Campylobacter jejuni] ,1,ARG,ARG
+gb|WP_109545100.1|ARO:3005833|OXA-612 [Campylobacter jejuni] ,1,ARG,ARG
+gb|WP_070233680.1|ARO:3005835|OXA-614 [Campylobacter] ,1,ARG,ARG
+gb|WP_109545075.1|ARO:3005840|OXA-619 [Campylobacter jejuni] ,1,ARG,ARG
+gb|WP_052794776.1|ARO:3005846|OXA-625 [Campylobacter jejuni] ,1,ARG,ARG
+gb|WP_109545084.1|ARO:3005855|OXA-634 [Campylobacter jejuni] ,1,ARG,ARG
+gb|WP_140423314.1|ARO:3005865|OXA-645 [Acinetobacter johnsonii] ,1,ARG,ARG
+gb|WP_058870660.1|ARO:3005867|OXA-651 [Acinetobacter johnsonii] ,1,ARG,ARG
+gb|WP_058951457.1|ARO:3005868|OXA-652 [Acinetobacter johnsonii] ,1,ARG,ARG
+gb|WP_070210118.1|ARO:3005873|OXA-658 [Campylobacter] ,0.99,ARG,ARG
+gb|WP_114699273.1|ARO:3005876|OXA-661 [Acinetobacter venetianus] ,0.991428571428571,ARG,ARG
+gb|WP_096735335.1|ARO:3005879|OXA-667 [Acinetobacter guillouiae] ,1,ARG,ARG
+gb|WP_122630857.1|ARO:3005883|OXA-675 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_122630864.1|ARO:3005888|OXA-680 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_122630887.1|ARO:3005892|OXA-685 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_122630898.1|ARO:3005903|OXA-696 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_122630900.1|ARO:3005905|OXA-698 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_122630906.1|ARO:3005911|OXA-704 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_122630908.1|ARO:3005913|OXA-706 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_032018141.1|ARO:3005924|OXA-717 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_114699266.1|ARO:3005934|OXA-729 [Shewanella algae] ,0.99625,ARG,ARG
+gb|WP_128268241.1|ARO:3005946|OXA-742 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_128268242.1|ARO:3005947|OXA-743 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_128268246.1|ARO:3005951|OXA-747 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_128268248.1|ARO:3005953|OXA-749 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_128268251.1|ARO:3005956|OXA-752 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_128268255.1|ARO:3005960|OXA-756 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_128268256.1|ARO:3005961|OXA-757 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_128268263.1|ARO:3005968|OXA-764 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_128268264.1|ARO:3005969|OXA-765 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_128268268.1|ARO:3005973|OXA-769 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_128268270.1|ARO:3005975|OXA-771 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_128268274.1|ARO:3005979|OXA-775 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_049637206.1|ARO:3005983|OXA-780 [Aeromonas] ,0.99,ARG,ARG
+gb|WP_054500785.1|ARO:3005992|OXA-789 [Achromobacter dolens] ,1,ARG,ARG
+gb|WP_136512085.1|ARO:3005993|OXA-793 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WP_136512087.1|ARO:3005995|OXA-795 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_136512088.1|ARO:3005997|OXA-797 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_136512091.1|ARO:3006000|OXA-800 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_136512092.1|ARO:3006001|OXA-801 [Acinetobacter pittii] ,1,ARG,ARG
+"gb|WP_136512096.1|ARO:3006005|OXA-805 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",1,ARG,ARG
+gb|WP_005404206.1|ARO:3006012|OXA-813 [Acinetobacter] ,1,ARG,ARG
+gb|WP_140423320.1|ARO:3006024|OXA-827 [Pseudomonas aeruginosa] ,1,ARG,ARG
+"gb|WP_152315468.1|ARO:3006027|OXA-830 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",1,ARG,ARG
+gb|WP_150823471.1|ARO:3006033|OXA-839 [Achromobacter xylosoxidans] ,1,ARG,ARG
+gb|WP_150823472.1|ARO:3006034|OXA-840 [Acinetobacter pittii] ,1,ARG,ARG
+gb|WP_087088911.1|ARO:3006036|OXA-842 [Acinetobacter pittii] ,1,ARG,ARG
+gb|WP_150823474.1|ARO:3006037|OXA-843 [Acinetobacter pittii] ,0.9935,ARG,ARG
+gb|WP_150823476.1|ARO:3006039|OXA-845 [Acinetobacter haemolyticus] ,1,ARG,ARG
+gb|WP_152315470.1|ARO:3006049|OXA-857 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_152315472.1|ARO:3006051|OXA-859 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_152315493.1|ARO:3006072|OXA-880 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_152315502.1|ARO:3006081|OXA-889 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_152315503.1|ARO:3006082|OXA-890 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_156404658.1|ARO:3006087|OXA-896 [Enterobacter cloacae] ,0.99875,ARG,ARG
+gb|WP_178317675.1|ARO:3006088|OXA-900 [Citrobacter freundii] ,0.99,ARG,ARG
+gb|WP_003122322.1|ARO:3006092|OXA-904 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_164461292.1|ARO:3006094|OXA-907 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_031694184.1|ARO:3006095|OXA-908 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_162280230.1|ARO:3006097|OXA-910 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_171476790.1|ARO:3006102|OXA-916 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WP_179284336.1|ARO:3006106|OXA-920 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WP_100507493.1|ARO:3006111|OXA-925 [Achromobacter ruhlandii] ,0.99,ARG,ARG
+gb|WP_034081711.1|ARO:3006117|OXA-937 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_078225401.1|ARO:3006122|OXA-942 [Acinetobacter pittii] ,1,ARG,ARG
+gb|WP_031690214.1|ARO:3006483|PDC-103 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_063864565.1|ARO:3006486|PDC-108 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_063864569.1|ARO:3006491|PDC-113 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_061189306.1|ARO:3006492|PDC-114 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_009313329.1|ARO:3006495|PDC-12 [Pseudomonas] ,1,ARG,ARG
+gb|WP_064483995.1|ARO:3006507|PDC-130 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_064484002.1|ARO:3006514|PDC-137 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_023114693.1|ARO:3006527|PDC-15 [Pseudomonas] ,1,ARG,ARG
+gb|WP_053816671.1|ARO:3006529|PDC-151 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_064511514.1|ARO:3006543|PDC-164 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_064511515.1|ARO:3006544|PDC-165 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_065102306.1|ARO:3006545|PDC-166 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_065159028.1|ARO:3006548|PDC-169 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_087587950.1|ARO:3006558|PDC-179 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_063864572.1|ARO:3006559|PDC-18 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_025325152.1|ARO:3006574|PDC-195 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_057388025.1|ARO:3006576|PDC-197 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_087587971.1|ARO:3006585|PDC-206 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_104009862.1|ARO:3006611|PDC-233 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_104009835.1|ARO:3006615|PDC-237 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_104009841.1|ARO:3006622|PDC-244 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_104009843.1|ARO:3006625|PDC-247 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_109791185.1|ARO:3006630|PDC-251 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_109791186.1|ARO:3006631|PDC-252 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_109791201.1|ARO:3006643|PDC-267 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_109791205.1|ARO:3006647|PDC-273 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_070698497.1|ARO:3006652|PDC-278 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_016252988.1|ARO:3006658|PDC-286 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_111672898.1|ARO:3006659|PDC-287 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_061193431.1|ARO:3006668|PDC-298 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_111672888.1|ARO:3006669|PDC-299 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_111672908.1|ARO:3006672|PDC-301 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_016562272.1|ARO:3006680|PDC-31 [Pseudomonas] ,1,ARG,ARG
+gb|WP_128268280.1|ARO:3006687|PDC-317 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_150823478.1|ARO:3006688|PDC-318 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_150823479.1|ARO:3006691|PDC-320 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_012074328.1|ARO:3006699|PDC-33 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_150823489.1|ARO:3006701|PDC-331 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_003137570.1|ARO:3006709|PDC-34 [Pseudomonas] ,1,ARG,ARG
+gb|WP_148044439.1|ARO:3006716|PDC-347 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_148044440.1|ARO:3006717|PDC-348 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_003093423.1|ARO:3006719|PDC-35 [Pseudomonas] ,1,ARG,ARG
+gb|WP_148044442.1|ARO:3006720|PDC-350 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_148044446.1|ARO:3006724|PDC-355 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_148044455.1|ARO:3006736|PDC-366 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_148044456.1|ARO:3006738|PDC-368 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_148044464.1|ARO:3006748|PDC-378 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_148044465.1|ARO:3006749|PDC-379 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_164461294.1|ARO:3006760|PDC-390 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_164461298.1|ARO:3006763|PDC-394 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_164461299.1|ARO:3006764|PDC-395 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_168247885.1|ARO:3006767|PDC-398 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_168247898.1|ARO:3006783|PDC-414 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_134600670.1|ARO:3006793|PDC-423 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_179284365.1|ARO:3006797|PDC-427 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_179284371.1|ARO:3006799|PDC-430 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_179284372.1|ARO:3006801|PDC-432 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_179284373.1|ARO:3006803|PDC-434 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_049305288.1|ARO:3006810|PDC-442 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_179284382.1|ARO:3006813|PDC-445 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_179284383.1|ARO:3006814|PDC-446 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_179284389.1|ARO:3006819|PDC-452 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_043083525.1|ARO:3006827|PDC-46 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_197749409.1|ARO:3006828|PDC-460 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_063864583.1|ARO:3006843|PDC-58 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_043089496.1|ARO:3006844|PDC-60 [Pseudomonas aeruginosa] ,1,ARG,ARG
+"gb|WP_104009831.1|ARO:3006132|PER-11 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",1,ARG,ARG
+"gb|WP_156404659.1|ARO:3006135|PER-14 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",0.988888888888889,ARG,ARG
+gb|WP_168247906.1|ARO:3006136|PER-15 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_202089433.1|ARO:3006137|PER-16 [Proteus mirabilis] ,0.99,ARG,ARG
+gb|WP_032699754.1|ARO:3006968|PLA-1 [Raoultella planticola] ,1,ARG,ARG
+gb|WP_032696109.1|ARO:3006970|PLA-3 [Raoultella planticola] ,1,ARG,ARG
+"gb|WP_041884311.1|ARO:3006972|PLN-1 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",0.9855,ARG,ARG
+gb|WP_043942497.1|ARO:3006976|PST-1 [Pseudomonas stutzeri] ,0.998,ARG,ARG
+"gb|WP_075226241.1|ARO:3006978|PSV-1 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",1,ARG,ARG
+gb|WP_128268284.1|ARO:3006982|RSD2-1 [uncultured bacterium] ,0.99,ARG,ARG
+"gb|WP_009821475.1|ARO:3006987|SGM-1 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",0.988888888888889,ARG,ARG
+"gb|WP_013846594.1|ARO:3006990|SGM-4 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",0.99,ARG,ARG
+"gb|WP_010337133.1|ARO:3006993|SGM-7 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",1,ARG,ARG
+gb|WP_063864620.1|ARO:3001341|SHV-132 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WP_063864666.1|ARO:3003590|SHV-190 [Klebsiella pneumoniae] ,1,ARG,ARG
+"gb|WP_015818996.1|ARO:3007002|TTU-1 [Bacteria, Viruses, Fungi, and other genome sequence associated with antimicrobial resistance] ",0.977777777777778,ARG,ARG
+gb|WP_063865150.1|ARO:3003146|VEB-10 [Proteus mirabilis] ,1,ARG,ARG
+gb|WP_063865151.1|ARO:3006208|VEB-11 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_063865154.1|ARO:3006211|VEB-14 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_063865165.1|ARO:3007004|VHW-1 [Vibrio harveyi] ,0.99,ARG,ARG
+gb|WP_063865191.1|ARO:3002311|VIM-41 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_128268287.1|ARO:3005510|VIM-62 [Pseudomonas putida] ,1,ARG,ARG
+gb|AGP27106.1|ARO:3007010|norC [Staphylococcus aureus] ,0.98,ARG,ARG
+gb|AEV23046.1|ARO:3007019|fexB [Enterococcus faecium] ,0.99,ARG,ARG
+gb|AAB53259.1|ARO:3002671|Lreu_cat-TC [Limosilactobacillus reuteri] ,0.9595,ARG,ARG
+gb|AAA65958.1|ARO:3002955|vanY_in_vanA_cl [Enterococcus faecium] ,0.967142857142857,ARG,ARG
+gb|AAF61331.1|ARO:3002966|vanXY_in_vanC [Enterococcus gallinarum] ,0.917623015873016,ARG,ARG
+gb|AAA65957.1|ARO:3002949|vanX_in_vanA_cl [Enterococcus faecium] ,0.861,ARG,ARG
+gb|AAB05625.1|ARO:3002964|vanW_in_vanB_cl [Enterococcus faecalis] ,0.965777777777778,ARG,ARG
+gb|BAF91108.1|ARO:3000847|KHM-1 [Citrobacter freundii] ,0.99,ARG,ARG
+gb|AAR84673.1|ARO:3002936|vanS_in_vanF_cl [Paenibacillus popilliae ATCC 14706] ,0.984,ARG,ARG
+gb|AGU01679.2|ARO:3003894|Rm3 [uncultured bacterium] ,0.98,ARG,ARG
+gb|UTS94241.1|ARO:3007451|TEM-247 [Pseudomonas alloputida] ,1,ARG,ARG
+gb|AMY61250.1|ARO:3004092|HMB-1 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|ASF81896.1|ARO:3004139|MCR-3.1 [Escherichia coli] ,1,ARG,ARG
+gb|ASR73329.1|ARO:3004325|MCR-4.1 [Salmonella sp.] ,1,ARG,ARG
+gb|ASK40551.1|ARO:3004332|MCR-5.1 [Salmonella enterica subsp. enterica serovar Paratyphi B] ,1,ARG,ARG
+gb|WP_041777404.1|ARO:3004480|Bado_rpoB_RIF [Bifidobacterium adolescentis] ,0.984166666666667,ARG,ARG
+gb|ABX54689.1|ARO:3002973|vanTm_in_vanL [Enterococcus faecalis] ,0.95775,ARG,ARG
+gb|ACL82957.1|ARO:3002928|vanR_in_vanM_cl [Enterococcus faecium] ,0.940607142857143,ARG,ARG
+gb|BAE83690.1|ARO:3003724|vanW_in_vanI_cl [Desulfitobacterium hafniense Y51] ,0.951892857142857,ARG,ARG
+gb|QNR09092.1|ARO:3007042|msr(G) [Macrococcus canis] ,0.97,ARG,ARG
+gb|QQM99829.1|ARO:3007047|mef(H) [Clostridioides difficile] ,0.894583333333334,ARG,ARG
+gb|QRM14288.1|ARO:3007089|KPC-83 [Aeromonas caviae] ,1,ARG,ARG
+gb|DAC85639.1|ARO:3007097|FosM1 [Bacillus massiliigabonensis] ,0.961,ARG,ARG
+gb|AIM40056.1|ARO:3007112|nimJ [Bacteroides fragilis] ,0.92725,ARG,ARG
+gb|CAA50578.1|ARO:3004655|nimB [Bacteroides fragilis] ,1,ARG,ARG
+gb|AAR29485.1|ARO:3007120|tet(O/M/O) [Campylobacter coli] ,1,ARG,ARG
+gb|AAO42740.1|ARO:3007123|tet(O/W/O) [Megasphaera elsdenii] ,1,ARG,ARG
+gb|QSX93374.1|ARO:3007126|ROB-12 [Pasteurella multocida] ,1,ARG,ARG
+gb|AGH37381.1|ARO:3005072|ROB-13 [Bibersteinia trehalosi USDA-ARS-USMARC-192] ,1,ARG,ARG
+gb|CCP44842.1|ARO:3007182|blaC [Mycobacterium tuberculosis H37Rv] ,0.987777777777778,ARG,ARG
+gb|MBY8651254.1|ARO:3007188|vanH_in_vanP_cl [Enterococcus faecium] ,0.96,ARG,ARG
+gb|MBY8651253.1|ARO:3007189|vanP [Enterococcus faecium] ,1,ARG,ARG
+gb|BCO01847.1|ARO:3007202|NDM-16b [Escherichia coli] ,1,ARG,ARG
+gb|BCD41405.1|ARO:3007204|AAC(6')-Iap [Stenotrophomonas maltophilia] ,0.815,ARG,ARG
+gb|WP_150823497.1|ARO:3007227|MCR-8.3 [Klebsiella pneumoniae] ,0.994444444444444,ARG,ARG
+gb|UAX43328.1|ARO:3007218|NDM-41 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WP_160164897.1|ARO:3007234|MCR-1.23 [Salmonella enterica] ,1,ARG,ARG
+gb|WP_160164898.1|ARO:3007243|MCR-1.24 [Escherichia coli] ,0.965,ARG,ARG
+gb|WP_136512111.1|ARO:3007244|MCR-1.17 [Escherichia coli] ,1,ARG,ARG
+gb|WP_103252528.1|ARO:3007258|MCR-3.25 [Aeromonas veronii] ,1,ARG,ARG
+gb|WP_188331893.1|ARO:3007268|MCR-3.34 [Aeromonas jandaei] ,1,ARG,ARG
+gb|UUD58346.1|ARO:3007271|MCR-3.39 [Escherichia coli] ,1,ARG,ARG
+gb|WP_136512112.1|ARO:3007272|MCR-3.29 [Escherichia coli] ,1,ARG,ARG
+gb|AWM63467.1|ARO:3007273|MCR-3.19 [Escherichia coli] ,1,ARG,ARG
+gb|WP_188331886.1|ARO:3007283|MCR-2.4 [uncultured bacterium] ,0.99,ARG,ARG
+gb|HCJ5800995.1|ARO:3007284|MCR-2.3 [Escherichia coli] ,1,ARG,ARG
+gb|WP_188331889.1|ARO:3007287|MCR-2.7 [uncultured bacterium] ,1,ARG,ARG
+gb|QYE52347.1|ARO:3007383|KPC-95 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AAA16527.1|ARO:3007401|ANT(9)-Ib [Enterococcus faecalis] ,0.964,ARG,ARG
+gb|CYF42523.1|ARO:3004047|kdpD [Staphylococcus aureus] ,0.987222222222222,ARG,ARG
+gb|BBW41109.1|ARO:3003188|QnrB76 [Citrobacter portucalensis] ,1,ARG,ARG
+gb|VWQ00850.1|ARO:3003843|leuO [Escherichia coli] ,0.988333333333333,ARG,ARG
+gb|WP_231869637.1|ARO:3007814|VIM-77 [Pseudomonas shirazica] ,1,ARG,ARG
+gb|QXM27670.1|ARO:3007438|LAQ-1 [Lelliottia amnigena] ,1,ARG,ARG
+gb|UZC76857.1|ARO:3007445|NDM-46 [Escherichia coli] ,1,ARG,ARG
+gb|UAY85937.1|ARO:3007449|KPC-97 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|QWY17601.1|ARO:3007453|TEM-244 [Escherichia coli] ,1,ARG,ARG
+gb|UBJ91320.1|ARO:3007452|KPC-99 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WP_234855925.1|ARO:3007463|IMP-93 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WP_242934067.1|ARO:3007465|IMP-95 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|BAN78519.1|ARO:3004638|AAC(6')-I-48 [Pseudomonas aeruginosa] ,0.852857142857143,ARG,ARG
+gb|UWS41116.1|ARO:3007483|RAD-1 [Riemerella anatipestifer] ,0.983333333333333,ARG,ARG
+gb|ALZ46148.1|ARO:3007489|dfrB10 [Pseudomonas putida] ,0.956440476190476,ARG,ARG
+gb|PKO69073.1|ARO:3007490|dfrB11 [Betaproteobacteria bacterium HGW-Betaproteobacteria-16] ,0.936440476190476,ARG,ARG
+gb|QWQ57435.1|ARO:3007515|ANT(9)-Ic [Brucella intermedia] ,0.948,ARG,ARG
+gb|WP_248496376.1|ARO:3007633|KPC-125 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|AID52933.1|ARO:3007650|CDA-1 [Cedecea davisae] ,0.976666666666667,ARG,ARG
+gb|NP_216393.1|ARO:3007662|Rv1877 [Mycobacterium tuberculosis H37Rv] ,0.99,ARG,ARG
+gb|AUW34365.1|ARO:3004444|RSA1-1 [uncultured bacterium] ,0.991111111111111,ARG,ARG
+gb|WKR28567.1|ARO:3007678|IreK [Enterococcus faecalis] ,0.998888888888889,ARG,ARG
+gb|WCB91330.1|ARO:3007695|CMY-185 [Escherichia coli] ,0.98,ARG,ARG
+gb|BCY26593.1|ARO:3007827|GES-49 [Aeromonas veronii bv. veronii] ,1,ARG,ARG
+gb|BDB58073.1|ARO:3007829|GES-51 [Citrobacter portucalensis] ,1,ARG,ARG
+gb|UQM94989.1|ARO:3007831|GES-53 [Enterobacter cloacae] ,1,ARG,ARG
+gb|UYS49421.1|ARO:3007835|GES-57 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|QVO43827.1|ARO:3007836|CARB-57 [Vibrio diabolicus] ,0.975,ARG,ARG
+gb|QYJ63007.1|ARO:3007837|CARB-58 [Salmonella enterica subsp. enterica serovar Schwarzengrund] ,1,ARG,ARG
+gb|UHK14159.1|ARO:3007885|ACT-102 [Enterobacter cloacae] ,1,ARG,ARG
+gb|UHK14163.1|ARO:3007886|ACT-103 [Enterobacter cloacae] ,1,ARG,ARG
+gb|UHK14164.1|ARO:3007887|ACT-104 [Enterobacter cloacae] ,1,ARG,ARG
+gb|UMO60338.1|ARO:3007888|ACT-105 [Enterobacter asburiae] ,1,ARG,ARG
+gb|UNN26045.1|ARO:3007890|ACT-107 [Enterobacter huaxiensis] ,0.94,ARG,ARG
+gb|UTT87806.1|ARO:3007892|ACT-109 [Enterobacter ludwigii] ,1,ARG,ARG
+gb|WEG44939.1|ARO:3007895|ACT-112 [Enterobacter ludwigii] ,1,ARG,ARG
+gb|WEY36195.1|ARO:3007899|ACT-117 [Enterobacter cloacae] ,1,ARG,ARG
+gb|WLO97154.1|ARO:3007906|ACT-124 [Enterobacter hormaechei] ,1,ARG,ARG
+gb|UKB65296.1|ARO:3007916|ACT-150 [Enterobacter cloacae] ,1,ARG,ARG
+gb|MBW8248988.1|ARO:3007921|ACT-156 [Enterobacter mori] ,1,ARG,ARG
+gb|MCE1398600.1|ARO:3007924|ACT-159 [Enterobacter cloacae] ,1,ARG,ARG
+gb|MCO4185007.1|ARO:3007926|ACT-161 [Enterobacter kobei] ,1,ARG,ARG
+gb|XAJ73543.1|ARO:3007932|ACT-169 [Enterobacter kobei] ,1,ARG,ARG
+gb|XAJ73544.1|ARO:3007933|ACT-170 [Enterobacter bugandensis] ,1,ARG,ARG
+gb|XAJ73558.1|ARO:3007947|ACT-184 [Enterobacter hormaechei] ,1,ARG,ARG
+gb|XAJ73560.1|ARO:3007949|ACT-186 [Enterobacter hormaechei] ,1,ARG,ARG
+gb|XAJ73562.1|ARO:3007951|ACT-188 [Enterobacter bugandensis] ,1,ARG,ARG
+gb|XAJ73563.1|ARO:3007952|ACT-189 [Enterobacter hormaechei] ,0.99,ARG,ARG
+gb|XAJ73567.1|ARO:3007956|ACT-193 [Enterobacter sichuanensis] ,1,ARG,ARG
+gb|XAJ73568.1|ARO:3007957|ACT-194 [Enterobacter hormaechei] ,1,ARG,ARG
+gb|ESM21743.1|ARO:3007962|ACT-90 [Enterobacter hormaechei] ,1,ARG,ARG
+gb|UEG31057.1|ARO:3007965|ACT-93 [Enterobacter cloacae] ,1,ARG,ARG
+gb|UEG31058.1|ARO:3007966|ACT-94 [Enterobacter cloacae] ,1,ARG,ARG
+gb|UHK14151.1|ARO:3007970|ACT-98 [Enterobacter cloacae] ,1,ARG,ARG
+gb|BAA07922.1|ARO:3007972|ACT-GC1 [Enterobacter cloacae] ,1,ARG,ARG
+gb|UBX38689.1|ARO:3007975|ADC-259 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|UGW32408.1|ARO:3007977|ADC-261 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|UTS94217.1|ARO:3007988|ADC-272 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WEG44937.1|ARO:3008009|ADC-293 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|MDC4589794.1|ARO:3008027|ADC-317 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|MDC4787251.1|ARO:3008043|ADC-333 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WIU89417.1|ARO:3008045|ADC-335 [Acinetobacter seifertii] ,1,ARG,ARG
+gb|WLF01978.1|ARO:3008052|ADC-342 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WVW91699.1|ARO:3008058|ADC-348 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|XGB73522.1|ARO:3008065|ADC-355 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|UIC51886.1|ARO:3008071|AFM-4 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|VAC93856.1|ARO:3008085|CMH-10 [Enterobacter cloacae] ,1,ARG,ARG
+gb|HAS1186197.1|ARO:3008089|CMH-14 [Enterobacter cloacae] ,1,ARG,ARG
+gb|HCM9257039.1|ARO:3008092|CMH-17 [Enterobacter cloacae] ,1,ARG,ARG
+gb|HBB4753723.1|ARO:3008093|CMH-18 [Enterobacter cloacae] ,1,ARG,ARG
+gb|AVL16970.1|ARO:3008094|CMH-19 [Enterobacter cloacae] ,1,ARG,ARG
+gb|XAJ73536.1|ARO:3008103|CMH-30 [Enterobacter cloacae] ,1,ARG,ARG
+gb|BDS51132.1|ARO:3008109|CMH-8 [Enterobacter cloacae] ,1,ARG,ARG
+gb|EMN0879540.1|ARO:3008110|CMH-9 [Enterobacter cloacae] ,1,ARG,ARG
+gb|UDF87831.1|ARO:3008115|CMY-178 [Escherichia coli] ,1,ARG,ARG
+gb|UGN21642.1|ARO:3008116|CMY-179 [Citrobacter meridianamericanus] ,1,ARG,ARG
+gb|BDT38920.1|ARO:3008120|CMY-183 [Citrobacter portucalensis] ,1,ARG,ARG
+gb|WNH41907.1|ARO:3008123|CMY-188 [Citrobacter freundii] ,1,ARG,ARG
+gb|WPR17911.1|ARO:3008125|CMY-190 [Citrobacter youngae] ,1,ARG,ARG
+gb|XAJ73534.1|ARO:3008101|CMH-28 [Enterobacter cloacae] Partial,1,ARG,ARG
+gb|XHO32883.1|ARO:3008133|CMY-199 [Escherichia coli] ,1,ARG,ARG
+gb|QPO25386.1|ARO:3008134|CTX-M-243 [Escherichia coli] ,1,ARG,ARG
+gb|QVO43831.1|ARO:3008136|CTX-M-246 [Kluyvera intermedia] ,1,ARG,ARG
+gb|UTH78367.1|ARO:3008144|CTX-M-255 [Escherichia coli] ,1,ARG,ARG
+gb|UXG78560.1|ARO:3008147|CTX-M-258 [Enterobacter hormaechei] ,1,ARG,ARG
+gb|UXY93308.1|ARO:3008148|CTX-M-259 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WNH41474.1|ARO:3008157|CTX-M-268 [Escherichia coli] ,1,ARG,ARG
+gb|WPW57311.1|ARO:3008159|CTX-M-270 [Kluyvera ascorbata] ,1,ARG,ARG
+gb|XHO32885.1|ARO:3008164|CTX-M-275 [Escherichia coli] ,1,ARG,ARG
+gb|XHO32886.1|ARO:3008165|CTX-M-276 [Escherichia coli] ,1,ARG,ARG
+gb|BEK76843.1|ARO:3008168|DHA-30 [Morganella morganii] ,1,ARG,ARG
+gb|AAW82619.1|ARO:3008195|GOB-17 [Elizabethkingia meningoseptica] ,1,ARG,ARG
+gb|AAL26995.1|ARO:3008201|HER-2 [Atlantibacter hermannii] ,0.998571428571429,ARG,ARG
+gb|CAD60969.1|ARO:3008204|HER-5 [Atlantibacter hermannii] ,0.998571428571429,ARG,ARG
+gb|MDX7665057.1|ARO:3008208|IMI-10 [Enterobacter asburiae] ,1,ARG,ARG
+gb|WLF01979.1|ARO:3008217|IMP-102 [Pseudomonas asiatica] ,1,ARG,ARG
+gb|WEG44269.1|ARO:3008225|IMP-99 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|UIY90578.1|ARO:3008242|KPC-112 [Klebsiella pneumoniae] ,0.994285714285714,ARG,ARG
+gb|UNN26051.1|ARO:3008250|KPC-120 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|UOX08352.1|ARO:3008253|KPC-124 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|USG13864.1|ARO:3008257|KPC-129 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|USQ89943.1|ARO:3008259|KPC-131 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|UXO99696.1|ARO:3008269|KPC-143 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|UXP87111.1|ARO:3008270|KPC-144 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WAY00162.1|ARO:3008280|KPC-154 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WBG96004.1|ARO:3008281|KPC-155 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|MDG1646356.1|ARO:3008283|KPC-157 [Klebsiella huaxiensis] ,1,ARG,ARG
+gb|WDQ79090.1|ARO:3008285|KPC-159 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WEG44277.1|ARO:3008289|KPC-163 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WEG44934.1|ARO:3008293|KPC-167 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WNH41911.1|ARO:3008294|KPC-168 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WGW19928.1|ARO:3008300|KPC-174 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WKT28610.1|ARO:3008307|KPC-181 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WMQ58826.1|ARO:3008315|KPC-189 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WMZ17075.1|ARO:3008318|KPC-192 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WRW33975.1|ARO:3008331|KPC-208 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WVD92252.1|ARO:3008332|KPC-209 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|XBP46894.1|ARO:3008346|KPC-228 [Klebsiella pneumoniae] ,0.994285714285714,ARG,ARG
+gb|QMU31921.1|ARO:3008362|KPC-67 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|XAJ73571.1|ARO:3008380|MIR-33 [Enterobacter roggenkampii] ,1,ARG,ARG
+gb|QUW44775.1|ARO:3008383|MOX-15 [Aeromonas caviae] ,0.99875,ARG,ARG
+gb|BDS51124.1|ARO:3008387|MOX-19 [Aeromonas caviae] ,0.99875,ARG,ARG
+gb|BDS51126.1|ARO:3008389|MOX-21 [Aeromonas caviae] ,0.99875,ARG,ARG
+gb|BDT38928.1|ARO:3008391|MOX-23 [Aeromonas caviae] ,1,ARG,ARG
+gb|BDT38929.1|ARO:3008392|MOX-24 [Aeromonas caviae] ,0.99875,ARG,ARG
+gb|WEM34775.1|ARO:3008400|NDM-52 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|QWA20202.1|ARO:3008423|OXA-1002 [Acinetobacter pittii] ,1,ARG,ARG
+gb|QWA20203.1|ARO:3008424|OXA-1003 [Acinetobacter oleivorans] ,1,ARG,ARG
+gb|QWA20206.1|ARO:3008427|OXA-1006 [Acinetobacter johnsonii] ,0.98,ARG,ARG
+gb|QWY90353.1|ARO:3008437|OXA-1016 [Pseudomonas indoloxydans] ,1,ARG,ARG
+gb|QYH55594.1|ARO:3008443|OXA-1022 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|QYH55601.1|ARO:3008450|OXA-1029 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|QYH55602.1|ARO:3008451|OXA-1030 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|QYH55603.1|ARO:3008452|OXA-1031 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|BDB16607.1|ARO:3008458|OXA-1037 [Aeromonas caviae] ,0.98,ARG,ARG
+gb|UBS26085.1|ARO:3008459|OXA-1040 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|UHO07590.1|ARO:3008470|OXA-1051 [Acinetobacter calcoaceticus] ,1,ARG,ARG
+gb|UKC75979.1|ARO:3008475|OXA-1057 [Pseudomonas oleovorans] ,0.931222222222222,ARG,ARG
+gb|ULU82604.1|ARO:3008477|OXA-1059 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|ULU82608.1|ARO:3008481|OXA-1063 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|ULU82617.1|ARO:3008486|OXA-1068 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|ULU82660.1|ARO:3008503|OXA-1085 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|ULU82664.1|ARO:3008504|OXA-1086 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|ULU82667.1|ARO:3008506|OXA-1088 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|UNN26046.1|ARO:3008512|OXA-1094 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|UNN26057.1|ARO:3008515|OXA-1097 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|UNN26062.1|ARO:3008520|OXA-1102 [Brachyspira pulli] ,1,ARG,ARG
+gb|UOF88498.1|ARO:3008526|OXA-1108 [Aliarcobacter butzleri] ,1,ARG,ARG
+gb|UOM32500.1|ARO:3008531|OXA-1113 [Acinetobacter pittii] ,1,ARG,ARG
+gb|UOM32503.1|ARO:3008534|OXA-1116 [Acinetobacter schindleri] ,1,ARG,ARG
+gb|USC31971.1|ARO:3008538|OXA-1120 [Enterobacter cloacae] ,1,ARG,ARG
+gb|UTS94227.1|ARO:3008542|OXA-1124 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|UTS94234.1|ARO:3008548|OXA-1130 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|UTS94236.1|ARO:3008550|OXA-1132 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|UTS94246.1|ARO:3008555|OXA-1137 [Acinetobacter lactucae] ,0.9935,ARG,ARG
+gb|UUM03674.1|ARO:3008559|OXA-1141 [Pseudomonas parasichuanensis] ,1,ARG,ARG
+gb|UUM03676.1|ARO:3008561|OXA-1143 [Aeromonas caviae] ,0.98,ARG,ARG
+gb|UUM03678.1|ARO:3008563|OXA-1145 [Acinetobacter proteolyticus] ,0.990888888888889,ARG,ARG
+gb|UUT09020.1|ARO:3008564|OXA-1146 [Klebsiella oxytoca] ,1,ARG,ARG
+gb|UVA78447.1|ARO:3008567|OXA-1149 [Pandoraea commovens] ,1,ARG,ARG
+gb|BDS51117.1|ARO:3008571|OXA-1153 [Aeromonas taiwanensis] ,0.93,ARG,ARG
+gb|BDS51118.1|ARO:3008572|OXA-1154 [Aeromonas caviae] ,0.99,ARG,ARG
+gb|BDS51119.1|ARO:3008573|OXA-1155 [Aeromonas caviae] ,0.99,ARG,ARG
+gb|BDS51120.1|ARO:3008574|OXA-1156 [Aeromonas caviae] ,0.99,ARG,ARG
+gb|BDT38932.1|ARO:3008577|OXA-1159 [Aeromonas caviae] ,0.98,ARG,ARG
+gb|BDT38933.1|ARO:3008578|OXA-1160 [Aeromonas caviae] ,0.99,ARG,ARG
+gb|BDT38936.1|ARO:3008581|OXA-1163 [Aeromonas caviae] ,0.99,ARG,ARG
+gb|UZF98457.1|ARO:3008583|OXA-1165 [Acinetobacter pittii] ,1,ARG,ARG
+gb|UZF98459.1|ARO:3008584|OXA-1166 [Acinetobacter pittii] ,1,ARG,ARG
+gb|UZH96289.1|ARO:3008585|OXA-1167 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WAS27906.1|ARO:3008598|OXA-1182 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|MCU9167541.1|ARO:3008599|OXA-1183 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|MCU9347355.1|ARO:3008600|OXA-1184 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WEG43791.1|ARO:3008602|OXA-1186 [Citrobacter freundii] ,0.931222222222222,ARG,ARG
+gb|WEG44936.1|ARO:3008603|OXA-1187 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|MBJ8450702.1|ARO:3008609|OXA-1194 [Acinetobacter bereziniae] ,1,ARG,ARG
+gb|WHL50409.1|ARO:3008614|OXA-1202 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WMF72384.1|ARO:3008615|OXA-1203 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|BFF41851.1|ARO:3008637|OXA-1227 [Pandoraea sputorum] ,1,ARG,ARG
+gb|WVW91693.1|ARO:3008639|OXA-1229 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|WVW91697.1|ARO:3008643|OXA-1233 [Pseudomonas oleovorans] ,1,ARG,ARG
+gb|WVW91706.1|ARO:3008645|OXA-1235 [Acinetobacter pittii] ,1,ARG,ARG
+gb|EJN1410585.1|ARO:3008649|OXA-1239 [Pseudomonas aeruginosa] ,0.964,ARG,ARG
+gb|WYF30524.1|ARO:3008650|OXA-1240 [Providencia stuartii] ,1,ARG,ARG
+gb|WZN32242.1|ARO:3008653|OXA-1243 [Klebsiella sp.] ,1,ARG,ARG
+gb|XAP03056.1|ARO:3008657|OXA-1247 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|XBP46887.1|ARO:3008661|OXA-1251 [Achromobacter ruhlandii] ,0.99,ARG,ARG
+gb|XBP46889.1|ARO:3008663|OXA-1253 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|XGJ10591.1|ARO:3008675|OXA-1265 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|XGB73485.1|ARO:3008678|OXA-1268 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|XGB73486.1|ARO:3008679|OXA-1269 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|XGB73493.1|ARO:3008686|OXA-1276 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|XGB73496.1|ARO:3008689|OXA-1279 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|XGB73505.1|ARO:3008698|OXA-1288 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|XGB73508.1|ARO:3008701|OXA-1291 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|XGB73509.1|ARO:3008702|OXA-1292 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|XGB73510.1|ARO:3008703|OXA-1293 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|XGB73514.1|ARO:3008706|OXA-1296 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|XGB73515.1|ARO:3008707|OXA-1297 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|XGB73516.1|ARO:3008708|OXA-1298 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|XGB73517.1|ARO:3008709|OXA-1299 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|CAA56560.1|ARO:3008720|OXA-725 [Aeromonas sobria] ,0.999,ARG,ARG
+gb|QOI60719.1|ARO:3008723|OXA-933 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|QTG68655.1|ARO:3008729|OXA-952 [Acinetobacter bereziniae] ,1,ARG,ARG
+gb|EMM9379972.1|ARO:3008732|OXA-955 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|MBS2780954.1|ARO:3008733|OXA-956 [Aeromonas salmonicida] ,0.970444444444445,ARG,ARG
+gb|QVO43839.1|ARO:3008742|OXA-965 [Shewanella algae] ,0.99625,ARG,ARG
+gb|QWA20167.1|ARO:3008745|OXA-968 [Acinetobacter radioresistens] ,1,ARG,ARG
+gb|QWA20170.1|ARO:3008748|OXA-971 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|QWA20172.1|ARO:3008750|OXA-973 [Acinetobacter baumannii] ,1,ARG,ARG
+gb|QWA20190.1|ARO:3008768|OXA-991 [Acinetobacter schindleri] ,1,ARG,ARG
+gb|QWA20193.1|ARO:3008771|OXA-994 [Acinetobacter vivianii] ,1,ARG,ARG
+gb|QUG45386.1|ARO:3008779|OXY-1-13 [Klebsiella michiganensis] ,1,ARG,ARG
+gb|QNE50014.1|ARO:3008782|OXY-1-18 [Klebsiella michiganensis] ,1,ARG,ARG
+gb|MBG2697728.1|ARO:3008783|OXY-1-19 [Klebsiella michiganensis] ,1,ARG,ARG
+gb|CAA0290077.1|ARO:3008789|OXY-2-18 [Klebsiella oxytoca] ,1,ARG,ARG
+gb|QUE96219.1|ARO:3008804|OXY-4-3 [Klebsiella pasteurii] ,1,ARG,ARG
+gb|UPI86066.1|ARO:3008808|OXY-5-11 [Klebsiella michiganensis] ,1,ARG,ARG
+gb|WVW91709.1|ARO:3008822|PAM-5 [Pseudomonas tohonis] ,1,ARG,ARG
+gb|QYZ75858.1|ARO:3008842|PDC-495 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|QYZ75859.1|ARO:3008843|PDC-496 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|UGW32404.1|ARO:3008850|PDC-503 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|UHO07588.1|ARO:3008854|PDC-507 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|UHO07593.1|ARO:3008855|PDC-508 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|UKA98424.1|ARO:3008858|PDC-511 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|UMO60341.1|ARO:3008863|PDC-516 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|UTS94206.1|ARO:3008871|PDC-524 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WEG44941.1|ARO:3008890|PDC-543 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WFG63534.1|ARO:3008896|PDC-549 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WFG63535.1|ARO:3008897|PDC-550 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WKB14826.1|ARO:3008901|PDC-554 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WKB14828.1|ARO:3008903|PDC-556 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WKB14830.1|ARO:3008905|PDC-558 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WKB14831.1|ARO:3008906|PDC-559 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WKB14835.1|ARO:3008910|PDC-563 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WLF01987.1|ARO:3008915|PDC-568 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WLF01991.1|ARO:3008919|PDC-572 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WMP15086.1|ARO:3008923|PDC-576 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WPB15230.1|ARO:3008924|PDC-577 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WVW91688.1|ARO:3008935|PDC-588 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WVW91690.1|ARO:3008937|PDC-590 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WVW91692.1|ARO:3008939|PDC-592 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WYJ56550.1|ARO:3008940|PDC-593 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|WYJ56554.1|ARO:3008944|PDC-597 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|XGB73457.1|ARO:3008960|PDC-613 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|XGB73465.1|ARO:3008968|PDC-621 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|XGB73468.1|ARO:3008971|PDC-624 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|XGB73472.1|ARO:3008975|PDC-628 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|XGB73477.1|ARO:3008980|PDC-633 [Pseudomonas aeruginosa] ,1,ARG,ARG
+gb|PRF31748.1|ARO:3008988|PEN-A10 [Burkholderia multivorans] ,1,ARG,ARG
+gb|BAG46675.1|ARO:3008997|PEN-A1 [Burkholderia multivorans] ,1,ARG,ARG
+gb|SAJ99033.1|ARO:3008998|PEN-A20 [Burkholderia multivorans] ,1,ARG,ARG
+gb|PRG23231.1|ARO:3009002|PEN-A24 [Burkholderia multivorans] ,1,ARG,ARG
+gb|PRF70551.1|ARO:3009003|PEN-A25 [Burkholderia multivorans] ,1,ARG,ARG
+gb|MCO1416124.1|ARO:3009011|PEN-A32 [Burkholderia multivorans] ,1,ARG,ARG
+gb|PRG97326.1|ARO:3009016|PEN-A38 [Burkholderia multivorans] ,1,ARG,ARG
+gb|PRE15547.1|ARO:3009017|PEN-A3 [Burkholderia multivorans] ,1,ARG,ARG
+gb|MBU9498712.1|ARO:3009020|PEN-A7 [Burkholderia multivorans] ,1,ARG,ARG
+gb|AYZ01688.1|ARO:3009022|PEN-A9 [Burkholderia multivorans] ,1,ARG,ARG
+gb|ACO36252.1|ARO:3009026|PEN-B4 [Burkholderia cenocepacia] ,1,ARG,ARG
+gb|AAS87023.1|ARO:3009030|PLA-4 [Raoultella planticola] ,1,ARG,ARG
+gb|BFD45354.1|ARO:3009032|PNC-1 [Pandoraea sputorum] ,0.996666666666667,ARG,ARG
+gb|AKP72088.1|ARO:3009040|RASA-1 [Riemerella anatipestifer] ,0.96843253968254,ARG,ARG
+gb|WWB25208.1|ARO:3009044|SED-2 [Citrobacter amalonaticus] ,1,ARG,ARG
+gb|WKB12817.1|ARO:3009051|SHV-232 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|WPL92335.1|ARO:3009052|SHV-233 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|XBP46884.1|ARO:3009064|SHV-245 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|XGD00491.1|ARO:3009076|TEM-257 [Klebsiella pneumoniae] ,1,ARG,ARG
+gb|BEV74468.1|ARO:3009085|VEB-33 [Aeromonas veronii] ,1,ARG,ARG
+gb|XHO32909.1|ARO:3009089|VEB-37 [Proteus mirabilis] ,1,ARG,ARG
+gb|XHO32910.1|ARO:3009090|VEB-38 [Proteus mirabilis] ,1,ARG,ARG
+gb|XHO32912.1|ARO:3009092|VIM-88 [Enterobacter cloacae] ,1,ARG,ARG
+gb|WCS94748.1|ARO:3009101|CfiA31 [Bacteroides fragilis] ,1,ARG,ARG
+gb|AWG41961.1|ARO:3009192|OXY-1-7 [Klebsiella oxytoca] ,1,ARG,ARG
+gb|AAL82588.1|ARO:3002600|AAC_3Ib_AAC_6Ib [Pseudomonas aeruginosa] ,1,ARG,ARG
+"pdb|9GTS|2E Chain 2E, Phage tail sheath family protein",0,NONARG,NONARG
+"pdb|9GTS|2A Chain 2A, Phage tail sheath family protein",0,NONARG,NONARG
+"pdb|9GTS|1b Chain 1b, Phage tail protein",0,NONARG,NONARG
+"pdb|9GTS|1d Chain 1d, Phage tail protein",0,NONARG,NONARG
+"pdb|9GTP|3h Chain 3h, Phage tail sheath family protein",0,NONARG,NONARG
+"pdb|9GTP|2g Chain 2g, Phage tail sheath family protein",0,NONARG,NONARG
+"pdb|9GTP|1f Chain 1f, Phage tail sheath family protein",0,NONARG,NONARG
+"pdb|9GTP|2e Chain 2e, Phage tail sheath family protein",0,NONARG,NONARG
+"pdb|9GTP|2j Chain 2j, Phage tail sheath family protein",0,NONARG,NONARG
+"pdb|9GTP|1i Chain 1i, Phage tail sheath family protein",0,NONARG,NONARG
+"pdb|9GTP|2i Chain 2i, Phage tail sheath family protein",0,NONARG,NONARG
+"pdb|9EG4|G Chain G, Phage major capsid protein",0.105884920634921,NONARG,NONARG
+"pdb|9EG4|E Chain E, Phage major capsid protein",0.105884920634921,NONARG,NONARG
+"pdb|9EG4|A Chain A, Phage major capsid protein",0.105884920634921,NONARG,NONARG
+"pdb|9JG6|b Chain b, Phage stabilisation protein",0.137349206349206,NONARG,NONARG
+"pdb|9JG6|a Chain a, Phage stabilisation protein",0.137349206349206,NONARG,NONARG
+"pdb|9GB8|X Chain X, Phage tail sheath protein",0,NONARG,NONARG
+"pdb|9GB8|W Chain W, Phage tail sheath protein",0,NONARG,NONARG
+"pdb|9GB8|V Chain V, Phage tail sheath protein",0,NONARG,NONARG
+"pdb|9GB8|U Chain U, Phage tail sheath protein",0,NONARG,NONARG
+"pdb|9GB8|P Chain P, Phage tail sheath protein",0,NONARG,NONARG
+"pdb|9GB6|U Chain U, Phage tail sheath protein",0,NONARG,NONARG
+"pdb|9GB6|S Chain S, Phage tail sheath protein",0,NONARG,NONARG
+"pdb|8BL4|B Chain B, Phage tail sheath family protein",0,NONARG,NONARG
+"pdb|8BL4|m Chain m, Phage tail protein",0,NONARG,NONARG
+"pdb|8BL4|S Chain S, Phage tail sheath family protein",0,NONARG,NONARG
+"pdb|8BL4|F Chain F, Phage tail sheath family protein",0,NONARG,NONARG
+"pdb|8BL4|X Chain X, Phage tail sheath family protein",0,NONARG,NONARG
+"pdb|8BL4|k Chain k, Phage tail protein",0,NONARG,NONARG
+"pdb|8BL4|K Chain K, Phage tail sheath family protein",0,NONARG,NONARG
+"pdb|8BL4|p Chain p, Phage tail protein",0,NONARG,NONARG
+"pdb|8BL4|v Chain v, Phage tail protein",0,NONARG,NONARG
+"pdb|8BKY|Q Chain Q, Phage tail sheath protein",0,NONARG,NONARG
+"pdb|8BKY|P Chain P, Phage tail sheath protein",0,NONARG,NONARG
+"pdb|8BKY|O Chain O, Phage tail sheath protein",0,NONARG,NONARG
+"pdb|8BKY|F Chain F, Phage tail sheath protein",0,NONARG,NONARG
+"pdb|7AEF|m Chain m, Phage tail protein",0,NONARG,NONARG
+"pdb|7AEF|h Chain h, Putative phage tail sheath protein FI",0,NONARG,NONARG
+"pdb|7AEK|5F Chain 5F, Putative phage tail sheath protein FI",0,NONARG,NONARG
+"pdb|7AEK|4F Chain 4F, Putative phage tail sheath protein FI",0,NONARG,NONARG
+"pdb|7AEK|3F Chain 3F, Putative phage tail sheath protein FI",0,NONARG,NONARG
+"pdb|7AEB|h Chain h, Putative phage tail sheath protein FI",0,NONARG,NONARG
+"pdb|7AE0|5c Chain 5c, Phage tail protein",0,NONARG,NONARG
+"pdb|7AE0|4e Chain 4e, Phage tail protein",0,NONARG,NONARG
+"pdb|7AE0|4d Chain 4d, Phage tail protein",0,NONARG,NONARG
+"pdb|7AE0|4D Chain 4D, Putative phage tail sheath protein FI",0,NONARG,NONARG
+"pdb|7AE0|3F Chain 3F, Putative phage tail sheath protein FI",0,NONARG,NONARG
+"pdb|7ADZ|2e Chain 2e, Phage tail protein",0,NONARG,NONARG
+"pdb|7ADZ|2a Chain 2a, Phage tail protein",0,NONARG,NONARG
+"pdb|7ADZ|2F Chain 2F, Putative phage tail sheath protein FI",0,NONARG,NONARG
+"pdb|7ADZ|2E Chain 2E, Putative phage tail sheath protein FI",0,NONARG,NONARG
+"pdb|7ADZ|2D Chain 2D, Putative phage tail sheath protein FI",0,NONARG,NONARG
+"pdb|7ADZ|1f Chain 1f, Phage tail protein",0,NONARG,NONARG
+"pdb|6TBA|52 Chain 52, Phage major tail protein, TP901-1 family",0,NONARG,NONARG
+"pdb|6TBA|5Y Chain 5Y, Phage major tail protein, TP901-1 family",0,NONARG,NONARG
+"pdb|6TBA|5P Chain 5P, Phage major tail protein, TP901-1 family",0,NONARG,NONARG
+"pdb|6TBA|5Q Chain 5Q, Phage major tail protein, TP901-1 family",0,NONARG,NONARG
+"pdb|6TBA|5S Chain 5S, Phage major tail protein, TP901-1 family",0,NONARG,NONARG
+"pdb|6TBA|C9 Chain C9, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|F9 Chain F9, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|A9 Chain A9, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|T9 Chain T9, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|Q9 Chain Q9, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|R9 Chain R9, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|Z9 Chain Z9, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|X9 Chain X9, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|BE Chain BE, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|FE Chain FE, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|TE Chain TE, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|OE Chain OE, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|QE Chain QE, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|XE Chain XE, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|BJ Chain BJ, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|GJ Chain GJ, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|IJ Chain IJ, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|HJ Chain HJ, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|TJ Chain TJ, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|QJ Chain QJ, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|ZJ Chain ZJ, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|HO Chain HO, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|TO Chain TO, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|WO Chain WO, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|OO Chain OO, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|BP Chain BP, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|C4 Chain C4, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|F4 Chain F4, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|H4 Chain H4, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|S4 Chain S4, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|Q4 Chain Q4, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|M4 Chain M4, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TBA|C5 Chain C5, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TUI|C4 Chain C4, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TUI|F4 Chain F4, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TUI|S4 Chain S4, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TUI|U4 Chain U4, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TUI|Q4 Chain Q4, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TUI|N4 Chain N4, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TUI|A5 Chain A5, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TUI|X4 Chain X4, Phage major capsid protein, HK97 family",0,NONARG,NONARG
+"pdb|6TE9|B Chain B, Phage portal protein, HK97 family",0.495031746031746,NONARG,NONARG
+"pdb|6TE8|A Chain A, Phage portal protein, HK97 family",0.495031746031746,NONARG,NONARG
+"pdb|6Y8Q|B Chain B, Abortive phage infection protein",0.097329365079365,NONARG,NONARG
+"pdb|6HP7|B Chain B, ARBITRIUM PEPTIDE RECEPTOR FROM SPBETA PHAGE in complex with 43 mer DNA",0.137261904761905,NONARG,NONARG
+"pdb|5MYI|D Chain D, dUTPase from DI S. aureus phage",0.283555555555556,NONARG,NONARG
+"pdb|8GAM|H Chain H, Phage associated protein",0.498353174603175,NONARG,NONARG
+"pdb|4S37|R Chain R, Phage baseplate protein",0.00111111111111111,NONARG,NONARG
+"pdb|4S37|O Chain O, Phage baseplate protein",0.00111111111111111,NONARG,NONARG
+"pdb|4S37|N Chain N, Phage baseplate protein",0.00111111111111111,NONARG,NONARG
+"pdb|4S37|I Chain I, Phage baseplate protein",0.00111111111111111,NONARG,NONARG
+"pdb|4S37|H Chain H, Phage baseplate protein",0.00111111111111111,NONARG,NONARG
+"pdb|4S37|G Chain G, Phage baseplate protein",0.00111111111111111,NONARG,NONARG
+"pdb|4S37|E Chain E, Phage baseplate protein",0.00111111111111111,NONARG,NONARG
+"pdb|4S37|A Chain A, Phage baseplate protein",0.00111111111111111,NONARG,NONARG
+"pdb|2AO9|A Chain A, Phage protein",0.00502777777777778,NONARG,NONARG
+"pdb|6GKX|A Chain A, Putative phage XkdM-like protein",0.81,ARG,NONARG
+"pdb|5MYF|D Chain D, dUTPase from DI S. aureus phage",0.283555555555556,NONARG,NONARG
+"pdb|8QO1|YB Chain YB, Putative phage portal protein",0,NONARG,NONARG
+"pdb|8QO0|YE Chain YE, Putative phage portal protein",0,NONARG,NONARG
+"pdb|8QO0|YB Chain YB, Putative phage portal protein",0,NONARG,NONARG
+"pdb|6IOA|A Chain A, Phage SPO1 DNA polymerase-related protein",0.187345238095238,NONARG,NONARG
+"pdb|2YVV|A Chain A, Hyaluronidase, phage associated",0.160111111111111,NONARG,NONARG
+"pdb|6HP3|A Chain A, ARBITRIUM PEPTIDE RECEPTOR FROM SPBETA PHAGE",0.00411111111111111,NONARG,NONARG
